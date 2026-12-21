@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-21",
+  "market": "US",
+  "currency": "USD",
+  "priceCap": 20,
+  "schedule": {
+    "time": "11:00",
+    "timezone": "Asia/Shanghai",
+    "cadence": "daily"
+  },
+  "criteria": [
+    "外观有可辨识的造型、配色、材质或工业设计",
+    "至少承担一个实际使用功能",
+    "排除纯装饰、通用工具套装、标准耗材、OE/OEM替换件"
+  ],
+  "candidates": [
+    {
+      "id": "1730614591545053827",
+      "name": "SliceX Professional Shop Knife",
+      "priceUSD": 8.99,
+      "sold": 2453,
+      "rating": 4.5,
+      "reviews": 179,
+      "appearance": "银色弧形金属机身、金色快速换刀拨盘、黑色刀鞘",
+      "function": "双用途切割",
+      "status": "外观+功能通过，待美国站刀具合规及1688报价",
+      "source1688": {
+        "status": "near_match",
+        "priceCNY": 8.55,
+        "sampleShippingCNY": 3.5,
+        "unit": "铝合金折叠美工刀",
+        "supplier": "青岛易购五金工具有限公司",
+        "sold": "40+件",
+        "note": "金色快速换刀拨盘同款尚未确认"
+      }
+    },
+    {
+      "id": "1729500793679942369",
+      "name": "180 Tape Holder",
+      "priceUSD": 19,
+      "sold": 971,
+      "rating": 4.3,
+      "reviews": 57,
+      "appearance": "蓝橙撞色外壳与黑色腕带",
+      "function": "免手持固定美纹纸胶带，可佩戴或挂在工具旁",
+      "status": "外观+功能通过，待1688报价与履约上限",
+      "source1688": {
+        "status": "exact_match_not_found",
+        "nearest": "跨境 Tape Applicator 胶带涂抹器",
+        "nearestPriceCNY": 20,
+        "sampleShippingCNY": 8,
+        "note": "蓝橙腕带式结构尚未在搜索结果确认"
+      }
+    },
+    {
+      "id": "1731096886646641076",
+      "name": "Volmees Extra Long Grabber Tool",
+      "priceUSD": 16.99,
+      "sold": 1397,
+      "rating": 4.6,
+      "reviews": 193,
+      "appearance": "黑黄配色、伸缩折叠杆、爪形夹头",
+      "function": "43英寸加长拾取，360度旋转夹爪和磁吸头",
+      "status": "外观+功能通过，待商标和外观专利核验",
+      "source1688": {
+        "status": "near_match",
+        "priceCNY": 9,
+        "unit": "折叠磁吸垃圾夹",
+        "supplier": "永康市睿树工贸有限公司",
+        "listedSold": "10万+件",
+        "note": "需核对43英寸、360度旋转和磁吸配置"
+      }
+    }
+  ],
+  "qualifiedReference": {
+    "name": "屋檐落叶清理铲",
+    "userConfirmed": true,
+    "note": "外观+功能合格参照；美国站同款待补，不计入美国三条链接"
+  },
+  "removed": [
+    {
+      "name": "柜门铰链修复片",
+      "reason": "OE替换件方向"
+    },
+    {
+      "name": "暖气片放气钥匙4把装",
+      "reason": "OE替换件方向"
+    }
+  ],
+  "procurement": {
+    "status": "logged_in",
+    "browserSession": "sourcing-us",
+    "checkedAt": "2026-12-21",
+    "profitStatus": "美国站佣金、税费、履约与实物运费未完成核验，暂不输出虚构利润"
+  },
+  "sources": {
+    "tiktokTools": "https://shop.tiktok.com/us/c/tools-hardware/604579",
+    "tiktokHandTools": "https://shop.tiktok.com/us/c/hand-tools/871688",
+    "tiktokHardware": "https://shop.tiktok.com/us/c/hardware/872328",
+    "tiktokGarden": "https://shop.tiktok.com/us/c/garden-tools/871944"
+  }
+}
