@@ -3,101 +3,95 @@
   "fx": 6.71205,
   "assumptions": {
     "commissionUS": 0.09,
-    "paymentFx": 0.012,
-    "note": "美国佣金暂按9%复核口径，正式上架前需在卖家后台按类目确认；美国销售税通常由平台在结账时处理，本表不预扣VAT。"
+    "paymentFx": 0.012
   },
-  "products": {
-    "zaprim": {
-      "price": 18.99,
-      "cogsRangeUSD": [
-        3.277687144762033,
-        4.618559158528319,
-        5.363488055065145
-      ],
-      "scenarios": {
-        "base": {
-          "sale": 18.99,
-          "cogs": 4.32,
-          "fulfillment": 4,
-          "contribution": 5.69,
-          "margin": 0.3
+  "families": {
+    "glasses": {
+      "variants": [
+        {
+          "name": "ZapRim",
+          "price": 18.99,
+          "base": 5.69,
+          "baseMargin": 0.3,
+          "conservative": 1.59,
+          "stress": -3.05
         },
-        "conservative": {
-          "sale": 18.99,
-          "cogs": 4.32,
-          "fulfillment": 4.5,
-          "contribution": 1.59,
-          "margin": 0.084
+        {
+          "name": "YXCY W6131",
+          "price": 16.71,
+          "base": 4.01,
+          "baseMargin": 0.24,
+          "conservative": 0.34,
+          "stress": -3.93
         },
-        "stress": {
-          "sale": 17.09,
-          "cogs": 5.36,
-          "fulfillment": 5,
-          "contribution": -3.05,
-          "margin": -0.178
+        {
+          "name": "Bes Car Decor",
+          "price": 19.49,
+          "base": 6.06,
+          "baseMargin": 0.311,
+          "conservative": 1.86,
+          "stress": -2.86
         }
+      ],
+      "cogsRangeCNY": [
+        22,
+        36
+      ]
+    },
+    "fan": {
+      "price": 14.29,
+      "cogsRangeCNY": [
+        15,
+        26.9
+      ],
+      "base": {
+        "sale": 14.29,
+        "cogs": 3.28,
+        "ful": 4,
+        "contribution": 3.27,
+        "margin": 0.229
+      },
+      "conservative": {
+        "sale": 14.29,
+        "cogs": 3.28,
+        "ful": 4.5,
+        "contribution": 0.05,
+        "margin": 0.004
+      },
+      "stress": {
+        "sale": 12.86,
+        "cogs": 4.01,
+        "ful": 5,
+        "contribution": -3.5,
+        "margin": -0.272
       }
     },
-    "bes": {
-      "price": 19.49,
-      "cogsRangeUSD": [
-        3.277687144762033,
-        4.618559158528319,
-        5.363488055065145
+    "scrubber": {
+      "price": 16.5,
+      "cogsRangeCNY": [
+        25,
+        42
       ],
-      "scenarios": {
-        "base": {
-          "sale": 19.49,
-          "cogs": 4.32,
-          "fulfillment": 4,
-          "contribution": 6.06,
-          "margin": 0.311
-        },
-        "conservative": {
-          "sale": 19.49,
-          "cogs": 4.32,
-          "fulfillment": 4.5,
-          "contribution": 1.86,
-          "margin": 0.095
-        },
-        "stress": {
-          "sale": 17.54,
-          "cogs": 5.36,
-          "fulfillment": 5,
-          "contribution": -2.86,
-          "margin": -0.163
-        }
-      }
-    },
-    "yxcy": {
-      "price": 16.71,
-      "cogsRangeUSD": [
-        3.277687144762033,
-        4.618559158528319,
-        5.363488055065145
-      ],
-      "scenarios": {
-        "base": {
-          "sale": 16.71,
-          "cogs": 4.32,
-          "fulfillment": 4,
-          "contribution": 4.01,
-          "margin": 0.24
-        },
-        "conservative": {
-          "sale": 16.71,
-          "cogs": 4.32,
-          "fulfillment": 4.5,
-          "contribution": 0.34,
-          "margin": 0.02
-        },
-        "stress": {
-          "sale": 15.04,
-          "cogs": 5.36,
-          "fulfillment": 5,
-          "contribution": -3.93,
-          "margin": -0.261
-        }
+      "base": {
+        "sale": 16.5,
+        "cogs": 4.77,
+        "ful": 4.5,
+        "contribution": 2.91,
+        "margin": 0.176
+      },
+      "conservative": {
+        "sale": 16.5,
+        "cogs": 4.77,
+        "ful": 5,
+        "contribution": -0.73,
+        "margin": -0.044
+      },
+      "stress": {
+        "sale": 14.85,
+        "cogs": 6.26,
+        "ful": 5.5,
+        "contribution": -5.4,
+        "margin": -0.364
       }
     }
   }
