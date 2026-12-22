@@ -27,7 +27,9 @@
           "detailUrl": "2026-12-22/#item-glasses",
           "tiktokUrl": "https://shop.tiktok.com/us/pdp/rechargeable-led-work-light-glasses-with-motion-sensor/1732769679533117630",
           "sourcing": "ZapRim、YXCY W6131、Bes Car Decor为同架构不同卖家/配色；1688参考款¥22–36，W6131-1直接对应¥22。",
-          "next": "先改镜片锁紧、包装抗压与续航；优先用ZapRim验证需求，用W6131验证最快供货。"
+          "next": "先改镜片锁紧、包装抗压与续航；优先用ZapRim验证需求，用W6131验证最快供货。",
+          "developDecision": "开发",
+          "developReason": "新品眼镜灯家族，已有美国销量与近期评论验证；先改镜片锁紧、防压包装和续航，再小批打样"
         },
         {
           "id": "fan",
@@ -47,7 +49,9 @@
           "detailUrl": "2026-12-22/#item-fan",
           "tiktokUrl": "https://shop.tiktok.com/us/pdp/luxury-diamond-handheld-fan-3-speeds-rechargeable-chic/1731551528330236728",
           "sourcing": "1688同款约¥15–26.9；深圳华丽塑胶¥15、裕创嘉¥26.9，供给充足。",
-          "next": "先解决贴钻、掉电与异响；保守情景几乎不赚钱，靠自然内容和礼物场景。"
+          "next": "先解决贴钻、掉电与异响；保守情景几乎不赚钱，靠自然内容和礼物场景。",
+          "developDecision": "开发",
+          "developReason": "外观与功能同时成立，美国销量、1304条评论和红人视频已验证；先解决贴钻工艺、掉电和异响"
         },
         {
           "id": "scrubber",
@@ -67,7 +71,9 @@
           "detailUrl": "2026-12-22/#item-scrubber",
           "tiktokUrl": "https://shop.tiktok.com/us/pdp/electric-spin-scrubber-led-display-9-brush-heads-waterproof/1731263504300347438",
           "sourcing": "1688约¥25–42；多家温州工厂有¥24.8–42伸缩数显电动刷，供给与销量信号强。",
-          "next": "先做开箱质检、刷毛寿命和真实续航测试；体积大，保守情景已转负。"
+          "next": "先做开箱质检、刷毛寿命和真实续航测试；体积大，保守情景已转负。",
+          "developDecision": "开发",
+          "developReason": "家庭清洁独立品线，1688供给与美国红人内容成立；利润和售后风险偏高，小批验证"
         }
       ]
     },
@@ -92,7 +98,9 @@
           "tiktokUrl": "https://shop.tiktok.com/us/pdp/slicex-professional-ergonomic-aluminum/1730614591545053827",
           "sourcing": "1688 近似铝合金折叠美工刀 ¥8.55，样品运费 ¥3.5；金色拨盘同款待拿样确认。",
           "next": "先核验刀具上架限制与年龄警示，再拿样对比；美国站利润待费用与履约口径核完。",
-          "reviewSignal": "真实评论首屏4正1负 · 头部红人视频112.5万播放"
+          "reviewSignal": "真实评论首屏4正1负 · 头部红人视频112.5万播放",
+          "developDecision": "不开发",
+          "developReason": "产品偏老，通用工具套装且利润或共性不足"
         },
         {
           "id": "tape-holder",
@@ -109,7 +117,9 @@
           "tiktokUrl": "https://shop.tiktok.com/us/pdp/180-tape-holder-by-durable-hands-free-painters-tape-tool-for-diy/1729500793679942369",
           "sourcing": "1688 暂未找到蓝橙腕带式同款，近期结果多为手持切割器或约 ¥20 的跨境胶带涂抹器。",
           "next": "先用图搜和供应商确认可穿戴结构；$19 接近价格上限，没有同款和成本优势就停止。",
-          "reviewSignal": "真实评论4正1确认 · 品牌推广视频16.3万播放"
+          "reviewSignal": "真实评论4正1确认 · 品牌推广视频16.3万播放",
+          "developDecision": "不开发",
+          "developReason": "产品偏老，通用工具套装且利润或共性不足"
         },
         {
           "id": "grabber",
@@ -126,7 +136,9 @@
           "tiktokUrl": "https://shop.tiktok.com/us/pdp/extra-long-grabber-tool-by-volmees-43-inches-reach-360-jaw-foldable-design/1731096886646641076",
           "sourcing": "1688 同类折叠磁吸垃圾夹约 ¥9，页面有全网 10 万+件记录；43 英寸和 360° 配置待核对。",
           "next": "核对功能配置和折叠结构专利，避开 Volmees 商标、包装与专利外观。",
-          "reviewSignal": "真实评论3正2售后问题 · 头部红人视频65.7万播放"
+          "reviewSignal": "真实评论3正2售后问题 · 头部红人视频65.7万播放",
+          "developDecision": "不开发",
+          "developReason": "产品偏老，缺少中美新品共性"
         }
       ],
       "status": "已淘汰"
