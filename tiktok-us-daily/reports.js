@@ -12,7 +12,7 @@ window.SOURCING_REPORTS = {
         {
           "id": "glasses",
           "name": "COB＋双侧射灯感应眼镜灯家族",
-          "category": "可穿戴照明",
+          "category": "可穿戴工作照明",
           "priceUSD": 16.71,
           "priceLabel": "$16.71–19.49",
           "sold": 7400,
@@ -32,7 +32,7 @@ window.SOURCING_REPORTS = {
         {
           "id": "fan",
           "name": "Bling Queen 钻饰手持涡轮风扇",
-          "category": "便携降温",
+          "category": "便携降温小家电",
           "priceUSD": 14.29,
           "priceLabel": "$14.29",
           "sold": 12100,
@@ -52,7 +52,7 @@ window.SOURCING_REPORTS = {
         {
           "id": "scrubber",
           "name": "数显伸缩电动清洁刷家族",
-          "category": "家庭清洁",
+          "category": "家庭清洁电器",
           "priceUSD": 16.5,
           "priceLabel": "$16.50起",
           "sold": 461,
