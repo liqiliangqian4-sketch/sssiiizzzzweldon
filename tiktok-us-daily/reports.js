@@ -1,8 +1,70 @@
 window.SOURCING_REPORTS = {
   "site": "TikTok Shop 美国站每日选品",
   "schedule": "每天 10:00 Asia/Shanghai",
-  "updatedDate": "2026-12-22",
+  "updatedDate": "2026-12-23",
   "reports": [
+    {
+      "date": "2026-12-23",
+      "title": "便携打印、精密测量、轮胎维护三个新品家族",
+      "url": "2026-12-23/",
+      "summary": "三个结构与使用场景不同的产品家族；美国TikTok搜索与商品页证据，低销量信号和品牌竞品已明确标注。",
+      "items": [
+        {
+          "id": "printer",
+          "name": "Wireless Mini Printer Kit 便携热敏打印机套装",
+          "category": "便携打印设备",
+          "priceUSD": 14.99,
+          "priceLabel": "$14.99",
+          "sold": 196,
+          "soldLabel": "196",
+          "rating": 4.7,
+          "ratingLabel": "4.7",
+          "status": "外观+功能 · 小体量验证",
+          "reviewSignal": "4.7分 / 196已售 · 含多色纸卷与贴纸配件",
+          "appearance": "薄荷绿圆角口袋机身，配多色热敏纸卷、贴纸、挂绳和USB线，礼品套装外观完整。",
+          "function": "203dpi无线热敏打印，无墨黑白打印标签、照片、笔记和手账贴纸。",
+          "image": "2026-12-23/assets/printer.webp",
+          "detailUrl": "2026-12-23/#item-printer",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/wireless-mini-printer-kit-portable-thermal-label-maker-203dpi/1729505163216132034"
+        },
+        {
+          "id": "tape-measure",
+          "name": "PROBON 7.5m 不锈钢镂空卷尺",
+          "category": "精密测量工具",
+          "priceUSD": 13.99,
+          "priceLabel": "$13.99",
+          "sold": 199,
+          "soldLabel": "199",
+          "rating": 4,
+          "ratingLabel": "4.0",
+          "status": "外观+功能 · 需求待放大",
+          "reviewSignal": "4.0分 / 199已售 · 测量工具新品信号偏弱",
+          "appearance": "镂空金属外壳、钛色双面尺带和工业风黑白刻度，外观识别度高。",
+          "function": "7.5m/25ft双面刻度、自锁回缩、防水防锈，适合木工与家装测量。",
+          "image": "2026-12-23/assets/tape-measure.webp",
+          "detailUrl": "2026-12-23/#item-tape-measure",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/tape-measure-7-5m-25ft-stainless-steel-waterproof-retractable/1731329639462572654"
+        },
+        {
+          "id": "gauge",
+          "name": "Rhino USA 150PSI 数显胎压计",
+          "category": "轮胎维护工具",
+          "priceUSD": 15.94,
+          "priceLabel": "$15.94",
+          "sold": 5400,
+          "soldLabel": "5.4K",
+          "rating": 4.6,
+          "ratingLabel": "4.6",
+          "status": "销量已验证 · 品牌竞品",
+          "reviewSignal": "4.6分 / 555评 · 5.4K已售 · 多条Creator earns commission视频",
+          "appearance": "黑绿防滑人体工学外壳、背光LCD与发光气嘴，功能型工具也具强品牌识别。",
+          "function": "150PSI、4种读数范围、背光显示与发光气嘴，夜间胎压检测。",
+          "image": "2026-12-23/assets/tire-gauge.webp",
+          "detailUrl": "2026-12-23/#item-gauge",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/digital-tire-pressure-gauge-rhino-usa-150-psi-ergonomic-design-with-light/1729591139457142868"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "title": "三个不同产品家族：可穿戴照明、钻饰风扇、电动清洁刷",
