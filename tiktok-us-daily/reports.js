@@ -1,5 +1,5 @@
 window.SOURCING_REPORTS = {
-  "site": "TikTok Shop 美国站每日选品",
+  "site": "TikTok Shop 美国站户外照明每日新品",
   "schedule": "每天 10:00 Asia/Shanghai",
   "updatedDate": "2026-12-23",
   "reports": [
@@ -193,5 +193,8 @@ window.SOURCING_REPORTS = {
       ],
       "status": "已淘汰"
     }
-  ]
+  ],
+  "focusCategory": "Outdoor Lighting / 户外照明",
+  "listingAgeTarget": "优先上市≤180天，必须记录证据与置信度",
+  "salesTarget": "优先已售≥300且近期增长明显；早期新品需有评论/视频增长证据"
 };
