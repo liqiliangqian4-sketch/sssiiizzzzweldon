@@ -1,6 +1,6 @@
 window.SOURCING_REPORTS = {
   "site": "TikTok Shop 美国站每日选品",
-  "schedule": "每天 11:00 Asia/Shanghai",
+  "schedule": "每天 10:00 Asia/Shanghai",
   "updatedDate": "2026-12-22",
   "reports": [
     {
