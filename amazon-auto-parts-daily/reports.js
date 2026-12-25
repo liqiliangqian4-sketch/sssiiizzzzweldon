@@ -134,7 +134,7 @@ window.SOURCING_REPORTS = {
           "category": "应急启动电源/储能",
           "name": "S ZEVZO ET03 4000A 便携应急启动电源 74Wh",
           "asin": "B0C42Y5TPD",
-          "market": "US / DE待核 / CA未见 / UK限制",
+          "market": "US / DE存在但不可售 / CA同ASIN 404 / UK同ASIN但配送受限",
           "priceLocal": "$59.99",
           "currency": "USD",
           "monthlySales": "10K+",
@@ -156,7 +156,7 @@ window.SOURCING_REPORTS = {
           "sourcing": "1688 搜索词：汽车应急启动电源 4000A 74Wh。需供应商提供电芯品牌、容量实测、BMS保护、输出夹认证、UN38.3/MSDS、循环寿命和质保。1688 当前需登录，报价未取得。",
           "profit": "规划口径：Amazon佣金15%、广告10%、退货8%、履约假设$9。扣费后、扣货值前约$31.19；保本落地成本上限约$31.19（¥223）。要求20%贡献率时落地成本≤$19.20（¥137）。情景示例：假设采购、认证摊销、包装与海运共¥130（$18.18），贡献约$13.01，贡献率21.7%；任何召回、运输或退货异常都会转负。",
           "profitBasis": "US价格/月购/评分已核验；跨国参数有差异；费用、认证摊销和¥130落地成本均为假设，无正式报价",
-          "reviewAnalysis": "US Amazon 公开页显示4.6分、6,976评；进入 /product-reviews/B0C42Y5TPD 会跳转 Amazon Sign in，因此没有可逐条引用的真实评论原文。需要登录后重点抽取不能启动、夹子发热、鼓包、电量虚标、噪音/温度与低温表现。",
+          "reviewAnalysis": "US Amazon 公开页显示4.6分、6,976评；进入 /product-reviews/B0C42Y5TPD 会跳转 Amazon Sign in，因此没有可逐条引用的真实评论原文。需要登录后重点抽取不能启动、夹子发热、鼓包、电量虚标、噪音/温度与低温表现。 多站点实测对比（2026-12-25）：①加拿大 amazon.ca/dp/B0C42Y5TPD 返回 Page Not Found；站内搜 S ZEVZO ET03 只见替换夹等配件，未见主机。②德国 amazon.de 同ASIN为 S ZEVZO Jump Starter Peak 2500A，4.6/6,603评，页面显示 Derzeit nicht verfügbar（目前不可售），未给价格或月购。③英国 amazon.co.uk 同ASIN为 Peak 2500A、4.6/6,603评，显示该配送地点无法派送，未显示价格；不能据此判断全英国长期禁售。结论：美国4000A版不能直接视为CA/DE/EU同参数在售商品。",
           "alternateMarkets": [
             {
               "market": "CA",
