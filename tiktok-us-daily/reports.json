@@ -1,8 +1,109 @@
 {
   "site": "TikTok Shop 美国站户外照明每日新品",
   "schedule": "每天 10:00 Asia/Shanghai",
-  "updatedDate": "2026-12-24",
+  "updatedDate": "2026-12-25",
   "reports": [
+    {
+      "date": "2026-12-25",
+      "title": "Outdoor Lighting：太阳能泛光灯、三头感应壁灯、太阳能自行车尾灯",
+      "url": "2026-12-25/",
+      "summary": "用可见 Playwright 浏览器核验的 3 个不同功能家族，均不超过 $20。三头感应壁灯的近期真实评论最活跃；泛光灯和自行车尾灯有销量但评论时间较早。1688 已打开并搜索，页面要求登录，采购价与供应商报价均未取得。",
+      "items": [
+        {
+          "id": "qawtor-solar-floodlight",
+          "name": "Qawtor 1176 LED 太阳能感应泛光灯",
+          "category": "太阳能泛光灯",
+          "priceUSD": 19.49,
+          "priceLabel": "$19.49",
+          "sold": 2300,
+          "soldLabel": "2.3K",
+          "rating": 4.6,
+          "ratingLabel": "4.6",
+          "status": "合规机会 · 8个月评价轨迹，不是短上市新品",
+          "reviewSignal": "真实页面：4.6 / 331评 · 已售 2.3K · 当前 $19.49",
+          "firstSeen": "2026-12-25",
+          "listingAgeConfidence": "高（仅就页面已有评价时间）",
+          "listingEvidence": "商品页是 Qawtor US 的 1176 LED 太阳能泛光灯。公开评价日期含 2026-04-25、05-02、05-29、06-15、07-03，说明至少已有约8个月交易评价轨迹；官方首次上架日未公开，不能称为今天的新上市产品。",
+          "appearance": "黑色宽面一体式泛光灯，正面大面积 LED 阵列，支持墙装/杆装和远程控制；属于辨识度明确的外观结构。",
+          "function": "太阳能日充夜亮、PIR 动作感应、光控/常亮/感应模式、遥控，页面宣称 IP65 防水，适合院子、车道、车库和围栏。",
+          "image": "2026-12-25/assets/qawtor-solar-floodlight.webp",
+          "detailUrl": "2026-12-25/#item-qawtor-solar-floodlight",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/solar-powered-courtyard-light-strip-with-remote-motion-sensor/1732024073591231406",
+          "linkType": "TikTok Shop 美国商品详情页",
+          "sourcing": "1688 搜索词：太阳能泛光灯 遥控 感应。需要登录后核实用新型、实际灯珠数、电池容量、IP 等级检测和是否含遥控器。",
+          "sourcingUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%E5%A4%AA%E9%98%B3%E8%83%BD%E6%B3%9B%E5%85%89%E7%81%AF%20%E9%81%A5%E6%8E%A7%20%E6%84%9F%E5%BA%94",
+          "profit": "口径假设：美国佣金9%、支付/汇损1.2%、联盟10%、退货6%，履约 $4（均为规划假设）。收入扣除这些后、扣货值前的空间约 $10.38；保本落地成本上限约 $10.38（¥74），若要求20%贡献率，落地成本上限约 $6.49（¥46）。情景示例：假设采购+包装+头程共 ¥35（$4.90），贡献约 $5.49，贡献率约28.2%；这不是供应商报价。",
+          "profitBasis": "页面售价 $19.49 已核验；费用、履约和 ¥35 落地成本均为情景假设，1688 正式报价未取得",
+          "creator": "未取得可核验的红人单条视频链接。商品详情页未公开创作者视频链接，TikTok 内容搜索需要登录；不编造红人数据。",
+          "reviewAnalysis": "真实评论原文与中文：①“I bought two solar lamps and I’m very happy with the results... I don’t spend on electricity.”→买了两盏，一盏装前门、一盏放院子，变化明显，而且不用花电费。②“Best really bright easy to install totally recommended” → 很亮、安装简单，强烈推荐。③“Muy buena la recomiendo ahora me estoy ahorrando” → 很好，推荐，现在能省电费。④“Exelente. Entrega. Rapida Buen. Producto” → 质量好、配送快、产品不错。⑤“Performance: So far so good” → 目前表现不错。页面显示部分为真实购买且含激励型评价，不能当作完全自然口碑。",
+          "sources": [
+            "https://shop.tiktok.com/us/pdp/solar-powered-courtyard-light-strip-with-remote-motion-sensor/1732024073591231406"
+          ]
+        },
+        {
+          "id": "soffiya-3head-solar",
+          "name": "Soffiya Home 三头 216 LED 太阳能感应壁灯",
+          "category": "三头感应安防壁灯",
+          "priceUSD": 15.59,
+          "priceLabel": "$15.59",
+          "sold": 9300,
+          "soldLabel": "9.3K",
+          "rating": 4.6,
+          "ratingLabel": "4.6",
+          "status": "合规机会 · 近期真实评论活跃，优先测试",
+          "reviewSignal": "真实页面：4.6 / 1,557评 · 已售 9.3K · 当前 $15.59",
+          "firstSeen": "2026-12-25",
+          "listingAgeConfidence": "中",
+          "listingEvidence": "公开页面未给出正式上架日。可见真实购买评价集中在 2026-12-14、12-15、12-17，且商品搜索结果 9.3K sold；只能证明近期仍有交易与评价，不能据此确认具体上市天数。",
+          "appearance": "黑色三灯头可调角度壁装结构，左右灯头可向不同方向展开，带独立太阳能板与遥控器，形态和单块泛光板明显不同。",
+          "function": "三头 216 LED 广角照明、PIR 感应（页面宣称约26英尺）、常亮/感应/自动三模式、遥控、遥控调亮度、灯头多向旋转、太阳能充电，页面文案称 2000mAh、IP65、夜间约8–10小时。",
+          "image": "2026-12-25/assets/soffiya-3head-solar.webp",
+          "detailUrl": "2026-12-25/#item-soffiya-3head-solar",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/solar-motion-sensor-light-3-head-216-led-remote-control-ip65-waterproof-solar-powered-for-garden-garage-porch/1732355045652992942",
+          "linkType": "TikTok Shop 美国商品详情页",
+          "sourcing": "1688 搜索词：太阳能三头感应灯。已在可见浏览器实际提交该搜索，1688 跳转到登录页，无法读取供应商、阶梯价和起订量；需要登录后补报价。",
+          "sourcingUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%E5%A4%AA%E9%98%B3%E8%83%BD%E4%B8%89%E5%A4%B4%E6%84%9F%E5%BA%94%E7%81%AF",
+          "profit": "同一规划假设：佣金9%、支付/汇损1.2%、联盟10%、退货6%，履约 $4。扣费后、扣货值前空间约 $7.51；保本落地成本上限约 $7.51（¥54），要求20%贡献率时落地成本上限约 $4.39（¥31）。情景示例：假设采购+包装+头程 ¥30（$4.20），贡献约 $3.31，贡献率约21.2%。未取得正式报价，不代表已可实现。",
+          "profitBasis": "页面售价 $15.59 已核验；费用、履约与 ¥30 落地成本为情景假设，需登录1688核价",
+          "creator": "未取得可核验单条红人视频链接；详情页未公开创作者视频锚点，不引用无法追溯的播放量。",
+          "reviewAnalysis": "真实评论原文与中文：①“Very happy with the purchase and price point! I use at my back door to help shine the pathway... turns on when I’m about 20 feet away.”→对购买和价格很满意，装在后门照路，约20英尺会感应亮起，会回购。②“Easy to install motion sensor waterproof ... lights up my whole driveway” → 安装简单，感应、防水、遥控，照亮整条车道，很实用。③“The motion sensor activates quickly and stays on for awhile... ordering another for the back yard!”→住乡下，门廊灯不够，这款感应快、照明久，准备再买一个放后院。④“It is really bright, an excellent sensor” → 很亮，感应很好。⑤低星“They are not good they are not charging good I need my money back” → 充不进电，要求退款。正面集中在感应灵敏、亮度和安装，主要风险是充电失效与电池耐久。",
+          "sources": [
+            "https://shop.tiktok.com/us/pdp/solar-motion-sensor-light-3-head-216-led-remote-control-ip65-waterproof-solar-powered-for-garden-garage-porch/1732355045652992942"
+          ]
+        },
+        {
+          "id": "dibms-solar-bike-tail-light",
+          "name": "DIBMS 太阳能/USB 自行车刹车尾灯",
+          "category": "骑行尾灯/安全灯",
+          "priceUSD": 14.98,
+          "priceLabel": "$14.98",
+          "sold": 2000,
+          "soldLabel": "2.0K",
+          "rating": 4.4,
+          "ratingLabel": "4.4",
+          "status": "合规边缘机会 · 非新品，先核实太阳能结构",
+          "reviewSignal": "真实页面：4.4 / 304评 · 已售 2.0K · 当前 $14.98",
+          "firstSeen": "2026-12-25",
+          "listingAgeConfidence": "高（仅就已有评价时间）",
+          "listingEvidence": "公开真实购买评价含 2025-10-26、2025-11-11、2026-06-22、2026-08-08、2026-08-13，至少已有一年以上评价轨迹，不符合短上市新品；官方上架日未公开。",
+          "appearance": "紧凑黑色自行车尾灯/转向灯模组，带夹扣安装结构、遥控器和多灯段显示；属于功能型骑行安全灯，不是纯装饰。",
+          "function": "页面宣称 5 种灯光模式、刹车/转向可见性、USB 充电、遥控、防水、约118g 塑料机身。重要缺口：标题含 Solar，但详情描述与问答主要写 USB 充电，未给出太阳能板位置、充电效率或电池容量，必须拿样确认是否真实太阳能充电。",
+          "image": "2026-12-25/assets/dibms-solar-bike-tail-light.webp",
+          "detailUrl": "2026-12-25/#item-dibms-solar-bike-tail-light",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/solar-bicycle-light-by-brand-name-usb-rechargeable-with-5-modes/1730975892364038577",
+          "linkType": "TikTok Shop 美国商品详情页",
+          "sourcing": "1688 搜索词：自行车尾灯 转向灯 USB充电 刹车感应。先找说明书中明确太阳能板规格的同类，不用标题含 Solar 但实际仅 USB 的产品。",
+          "sourcingUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%E8%87%AA%E8%A1%8C%E8%BD%A6%E5%B0%BE%E7%81%AF%20%E8%BD%AC%E5%90%91%E7%81%AF%20USB%E5%85%85%E7%94%B5%20%E5%88%B9%E8%BD%A6%E6%84%9F%E5%BA%94",
+          "profit": "规划假设同上且因小件履约 $4：扣平台/支付/联盟/退货后、扣货值前约 $7.06；保本落地成本上限约 $7.06（¥50），要求20%贡献率时约 $4.06（¥29）。情景示例：假设采购+包装+头程 ¥28（$3.92），贡献约 $3.14，贡献率约21.0%。真实 1688 采购价未取得。",
+          "profitBasis": "页面售价 $14.98 已核验；费用、履约与 ¥28 落地成本为情景假设",
+          "creator": "未取得可核验红人视频链接。商品页只证明已售和评价，不能据此推断红人投流。",
+          "reviewAnalysis": "真实评论原文与中文：①“This product works great right out of the box!! ... stayed on great and is very durable. 10/10 recommend” → 开箱即用，本打算用于摩托车，固定牢靠且耐用，10分推荐。②“...for the price I’d say it’s a good buy, light is very bright and smooth in the sequential turn signal mode...”→这个价位值得买，亮度高，流水转向顺畅，仍在测试稳定性，希望蜂鸣声可关闭。③西班牙语低星“...una semana... ya no funcionan... las direccionales... tirarla a la basura” → 用了一周、仅用两次就失效，转向灯也不工作，只能丢弃。④“Came with only one of the strap thingys... not sure why it doesn’t turn on” → 只收到一个绑带，不会安装且不亮。核心退货风险是耐久、缺件、安装和误以为有太阳能功能。",
+          "sources": [
+            "https://shop.tiktok.com/us/pdp/solar-bicycle-light-by-brand-name-usb-rechargeable-with-5-modes/1730975892364038577"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "title": "浏览器核验：Outdoor Lighting 候选复核（合规机会 0）",
@@ -302,6 +403,6 @@
     }
   ],
   "focusCategory": "Outdoor Lighting / 户外照明",
-  "listingAgeTarget": "优先上市≤180天，必须记录证据与置信度",
-  "salesTarget": "优先已售≥300且近期增长明显；早期新品需有评论/视频增长证据"
+  "listingAgeTarget": "优先上市≤180天；必须记录证据与置信度",
+  "salesTarget": "优先销量与近期增长；价格不高于$20、外观+至少一个真实使用功能"
 }
