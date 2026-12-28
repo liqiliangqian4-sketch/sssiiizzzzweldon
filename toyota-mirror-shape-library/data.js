@@ -3,13 +3,13 @@ window.TOYOTA_MIRROR_DATA = {
   "sourceUrl": "https://blindspotfitter.com/fitter/",
   "summary": {
     "models": 34,
-    "groups": 8,
     "templates": 50,
     "recommendedMatches": 0,
     "glassWidthMin": 174,
     "glassWidthMax": 251,
     "glassHeightMin": 123,
-    "glassHeightMax": 152
+    "glassHeightMax": 152,
+    "officialCategories": 3
   },
   "supplier": {
     "aspect": 1.495,
@@ -397,8 +397,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-4runner-2010-2013",
       "label": "2010–2013 Toyota 4Runner",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -462,6 +460,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-4runner-2010-2013",
         "label": "2010–2013 Toyota 4Runner",
@@ -499,8 +501,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-4runner-2014-2023",
       "label": "2014–2023 Toyota 4Runner",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -564,6 +564,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-4runner-2014-2023",
         "label": "2014–2023 Toyota 4Runner",
@@ -631,8 +635,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-avalon-2013-2018",
       "label": "2013–2018 Toyota Avalon",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -691,6 +693,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-avalon-2013-2018",
         "label": "2013–2018 Toyota Avalon",
@@ -738,8 +744,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-c-hr-2018-2022",
       "label": "2018–2022 Toyota C-HR",
-      "group": "G3",
-      "groupNumber": 3,
       "template": "classic",
       "templateName": "Classic rectangle",
       "templateSuits": "Full-size pickup",
@@ -808,6 +812,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-c-hr-2018-2022",
         "label": "2018–2022 Toyota C-HR",
@@ -850,8 +858,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-camry-2007-2011",
       "label": "2007–2011 Toyota Camry",
-      "group": "G3",
-      "groupNumber": 3,
       "template": "classic",
       "templateName": "Classic rectangle",
       "templateSuits": "Full-size pickup",
@@ -920,6 +926,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-camry-2007-2011",
         "label": "2007–2011 Toyota Camry",
@@ -962,8 +972,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-camry-2012-2017",
       "label": "2012–2017 Toyota Camry",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -1022,6 +1030,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-camry-2012-2017",
         "label": "2012–2017 Toyota Camry",
@@ -1069,8 +1081,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-camry-2018-2024",
       "label": "2018–2024 Toyota Camry",
-      "group": "G4",
-      "groupNumber": 4,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -1134,6 +1144,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-camry-2018-2024",
         "label": "2018–2024 Toyota Camry",
@@ -1186,8 +1200,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-corolla-2009-2013",
       "label": "2009–2013 Toyota Corolla",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -1246,6 +1258,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-corolla-2009-2013",
         "label": "2009–2013 Toyota Corolla",
@@ -1288,8 +1304,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-corolla-2014-2019",
       "label": "2014–2019 Toyota Corolla",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -1348,6 +1362,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-corolla-2014-2019",
         "label": "2014–2019 Toyota Corolla",
@@ -1395,8 +1413,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-corolla-2020-2025",
       "label": "2020–2025 Toyota Corolla",
-      "group": "G4",
-      "groupNumber": 4,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -1460,6 +1476,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-corolla-2020-2025",
         "label": "2020–2025 Toyota Corolla",
@@ -1507,8 +1527,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-corolla-cross-2022-2025",
       "label": "2022–2025 Toyota Corolla Cross",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -1572,6 +1590,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-corolla-cross-2022-2025",
         "label": "2022–2025 Toyota Corolla Cross",
@@ -1609,8 +1631,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-crown-2023-2026",
       "label": "2023–2026 Toyota Crown",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -1674,6 +1694,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-crown-2023-2026",
         "label": "2023–2026 Toyota Crown",
@@ -1711,8 +1735,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-fj-cruiser-2007-2014",
       "label": "2007–2014 Toyota FJ Cruiser",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -1776,6 +1798,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-fj-cruiser-2007-2014",
         "label": "2007–2014 Toyota FJ Cruiser",
@@ -1833,8 +1859,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-highlander-2008-2013",
       "label": "2008–2013 Toyota Highlander",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -1898,6 +1922,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-highlander-2008-2013",
         "label": "2008–2013 Toyota Highlander",
@@ -1945,8 +1973,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-highlander-2014-2019",
       "label": "2014–2019 Toyota Highlander",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -2010,6 +2036,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-highlander-2014-2019",
         "label": "2014–2019 Toyota Highlander",
@@ -2057,8 +2087,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-highlander-2020-2025",
       "label": "2020–2025 Toyota Highlander",
-      "group": "G5",
-      "groupNumber": 5,
       "template": "suv",
       "templateName": "Modern SUV",
       "templateSuits": "SUV, crossover",
@@ -2127,6 +2155,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-highlander-2020-2025",
         "label": "2020–2025 Toyota Highlander",
@@ -2174,8 +2206,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-prius-2010-2015",
       "label": "2010–2015 Toyota Prius",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -2234,6 +2264,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-prius-2010-2015",
         "label": "2010–2015 Toyota Prius",
@@ -2281,8 +2315,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-prius-2016-2020",
       "label": "2016–2020 Toyota Prius",
-      "group": "G6",
-      "groupNumber": 6,
       "template": "suv",
       "templateName": "Modern SUV",
       "templateSuits": "SUV, crossover",
@@ -2351,6 +2383,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-prius-2016-2020",
         "label": "2016–2020 Toyota Prius",
@@ -2393,8 +2429,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-prius-2023-2026",
       "label": "2023–2026 Toyota Prius",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -2458,6 +2492,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-prius-2023-2026",
         "label": "2023–2026 Toyota Prius",
@@ -2495,8 +2533,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-prius-c-2012-2019",
       "label": "2012–2019 Toyota Prius c",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -2555,6 +2591,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-prius-c-2012-2019",
         "label": "2012–2019 Toyota Prius c",
@@ -2612,8 +2652,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-prius-v-2012-2017",
       "label": "2012–2017 Toyota Prius v",
-      "group": "G6",
-      "groupNumber": 6,
       "template": "suv",
       "templateName": "Modern SUV",
       "templateSuits": "SUV, crossover",
@@ -2682,6 +2720,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-prius-v-2012-2017",
         "label": "2012–2017 Toyota Prius v",
@@ -2729,8 +2771,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-rav4-2009-2012",
       "label": "2009–2012 Toyota RAV4",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -2794,6 +2834,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-rav4-2009-2012",
         "label": "2009–2012 Toyota RAV4",
@@ -2831,8 +2875,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-rav4-2013-2018",
       "label": "2013–2018 Toyota RAV4",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -2896,6 +2938,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-rav4-2013-2018",
         "label": "2013–2018 Toyota RAV4",
@@ -2943,8 +2989,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-rav4-2019-2025",
       "label": "2019–2025 Toyota RAV4",
-      "group": "G7",
-      "groupNumber": 7,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -3013,6 +3057,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-rav4-2019-2025",
         "label": "2019–2025 Toyota RAV4",
@@ -3065,8 +3113,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-sequoia-2023-2026",
       "label": "2023–2026 Toyota Sequoia",
-      "group": "G8",
-      "groupNumber": 8,
       "template": "square",
       "templateName": "Boxy",
       "templateSuits": "Pickup, SUV, Jeep",
@@ -3125,6 +3171,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 311.1 L 0.9 261.4 L 3.7 216.1 L 8.4 175.0 L 15.0 138.3 L 23.4 105.9 L 33.7 77.8 L 45.9 54.0 L 59.9 34.6 L 75.8 19.4 L 93.6 8.6 L 113.3 2.2 L 134.8 0.0 L 865.2 0.0 L 886.7 2.2 L 906.4 8.6 L 924.2 19.4 L 940.1 34.6 L 954.1 54.0 L 966.3 77.8 L 976.6 105.9 L 985.0 138.3 L 991.6 175.0 L 996.3 216.1 L 999.1 261.4 L 1000.0 311.1 L 1000.0 740.7 L 999.2 782.1 L 996.9 820.0 L 993.0 854.2 L 987.5 884.8 L 980.5 911.8 L 971.9 935.2 L 961.8 955.0 L 950.1 971.2 L 936.8 983.8 L 922.0 992.8 L 905.6 998.2 L 887.6 1000.0 L 112.4 1000.0 L 94.4 998.2 L 78.0 992.8 L 63.2 983.8 L 49.9 971.2 L 38.2 955.0 L 28.1 935.2 L 19.5 911.8 L 12.5 884.8 L 7.0 854.2 L 3.1 820.0 L 0.8 782.1 L 0.0 740.7 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-sequoia-2023-2026",
         "label": "2023–2026 Toyota Sequoia",
@@ -3162,8 +3212,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-sienna-2011-2014",
       "label": "2011–2014 Toyota Sienna",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -3227,6 +3275,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-sienna-2011-2014",
         "label": "2011–2014 Toyota Sienna",
@@ -3264,8 +3316,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-sienna-2015-2020",
       "label": "2015–2020 Toyota Sienna",
-      "group": "G1",
-      "groupNumber": 1,
       "template": "compact",
       "templateName": "Compact rounded",
       "templateSuits": "Cars and crossovers",
@@ -3329,6 +3379,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-sienna-2015-2020",
         "label": "2015–2020 Toyota Sienna",
@@ -3376,8 +3430,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-tacoma-2012-2015",
       "label": "2012–2015 Toyota Tacoma",
-      "group": "G8",
-      "groupNumber": 8,
       "template": "square",
       "templateName": "Boxy",
       "templateSuits": "Pickup, SUV, Jeep",
@@ -3436,6 +3488,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 311.1 L 0.9 261.4 L 3.7 216.1 L 8.4 175.0 L 15.0 138.3 L 23.4 105.9 L 33.7 77.8 L 45.9 54.0 L 59.9 34.6 L 75.8 19.4 L 93.6 8.6 L 113.3 2.2 L 134.8 0.0 L 865.2 0.0 L 886.7 2.2 L 906.4 8.6 L 924.2 19.4 L 940.1 34.6 L 954.1 54.0 L 966.3 77.8 L 976.6 105.9 L 985.0 138.3 L 991.6 175.0 L 996.3 216.1 L 999.1 261.4 L 1000.0 311.1 L 1000.0 740.7 L 999.2 782.1 L 996.9 820.0 L 993.0 854.2 L 987.5 884.8 L 980.5 911.8 L 971.9 935.2 L 961.8 955.0 L 950.1 971.2 L 936.8 983.8 L 922.0 992.8 L 905.6 998.2 L 887.6 1000.0 L 112.4 1000.0 L 94.4 998.2 L 78.0 992.8 L 63.2 983.8 L 49.9 971.2 L 38.2 955.0 L 28.1 935.2 L 19.5 911.8 L 12.5 884.8 L 7.0 854.2 L 3.1 820.0 L 0.8 782.1 L 0.0 740.7 Z"
         }
       ],
+      "officialCategory": "Trucks",
+      "officialCategoryZh": "皮卡",
+      "officialCategoryKey": "trucks",
+      "officialCategoryOrder": 3,
       "sales": {
         "id": "toyota-tacoma-2012-2015",
         "label": "2012–2015 Toyota Tacoma",
@@ -3473,8 +3529,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-tacoma-2016-2023",
       "label": "2016–2023 Toyota Tacoma",
-      "group": "G6",
-      "groupNumber": 6,
       "template": "suv",
       "templateName": "Modern SUV",
       "templateSuits": "SUV, crossover",
@@ -3543,6 +3597,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Trucks",
+      "officialCategoryZh": "皮卡",
+      "officialCategoryKey": "trucks",
+      "officialCategoryOrder": 3,
       "sales": {
         "id": "toyota-tacoma-2016-2023",
         "label": "2016–2023 Toyota Tacoma",
@@ -3600,8 +3658,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-tundra-2007-2021",
       "label": "2007–2021 Toyota Tundra",
-      "group": "G8",
-      "groupNumber": 8,
       "template": "square",
       "templateName": "Boxy",
       "templateSuits": "Pickup, SUV, Jeep",
@@ -3660,6 +3716,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 311.1 L 0.9 261.4 L 3.7 216.1 L 8.4 175.0 L 15.0 138.3 L 23.4 105.9 L 33.7 77.8 L 45.9 54.0 L 59.9 34.6 L 75.8 19.4 L 93.6 8.6 L 113.3 2.2 L 134.8 0.0 L 865.2 0.0 L 886.7 2.2 L 906.4 8.6 L 924.2 19.4 L 940.1 34.6 L 954.1 54.0 L 966.3 77.8 L 976.6 105.9 L 985.0 138.3 L 991.6 175.0 L 996.3 216.1 L 999.1 261.4 L 1000.0 311.1 L 1000.0 740.7 L 999.2 782.1 L 996.9 820.0 L 993.0 854.2 L 987.5 884.8 L 980.5 911.8 L 971.9 935.2 L 961.8 955.0 L 950.1 971.2 L 936.8 983.8 L 922.0 992.8 L 905.6 998.2 L 887.6 1000.0 L 112.4 1000.0 L 94.4 998.2 L 78.0 992.8 L 63.2 983.8 L 49.9 971.2 L 38.2 955.0 L 28.1 935.2 L 19.5 911.8 L 12.5 884.8 L 7.0 854.2 L 3.1 820.0 L 0.8 782.1 L 0.0 740.7 Z"
         }
       ],
+      "officialCategory": "Trucks",
+      "officialCategoryZh": "皮卡",
+      "officialCategoryKey": "trucks",
+      "officialCategoryOrder": 3,
       "sales": {
         "id": "toyota-tundra-2007-2021",
         "label": "2007–2021 Toyota Tundra",
@@ -3752,8 +3812,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-tundra-2022-2026",
       "label": "2022–2026 Toyota Tundra",
-      "group": "G8",
-      "groupNumber": 8,
       "template": "square",
       "templateName": "Boxy",
       "templateSuits": "Pickup, SUV, Jeep",
@@ -3812,6 +3870,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 311.1 L 0.9 261.4 L 3.7 216.1 L 8.4 175.0 L 15.0 138.3 L 23.4 105.9 L 33.7 77.8 L 45.9 54.0 L 59.9 34.6 L 75.8 19.4 L 93.6 8.6 L 113.3 2.2 L 134.8 0.0 L 865.2 0.0 L 886.7 2.2 L 906.4 8.6 L 924.2 19.4 L 940.1 34.6 L 954.1 54.0 L 966.3 77.8 L 976.6 105.9 L 985.0 138.3 L 991.6 175.0 L 996.3 216.1 L 999.1 261.4 L 1000.0 311.1 L 1000.0 740.7 L 999.2 782.1 L 996.9 820.0 L 993.0 854.2 L 987.5 884.8 L 980.5 911.8 L 971.9 935.2 L 961.8 955.0 L 950.1 971.2 L 936.8 983.8 L 922.0 992.8 L 905.6 998.2 L 887.6 1000.0 L 112.4 1000.0 L 94.4 998.2 L 78.0 992.8 L 63.2 983.8 L 49.9 971.2 L 38.2 955.0 L 28.1 935.2 L 19.5 911.8 L 12.5 884.8 L 7.0 854.2 L 3.1 820.0 L 0.8 782.1 L 0.0 740.7 Z"
         }
       ],
+      "officialCategory": "Trucks",
+      "officialCategoryZh": "皮卡",
+      "officialCategoryKey": "trucks",
+      "officialCategoryOrder": 3,
       "sales": {
         "id": "toyota-tundra-2022-2026",
         "label": "2022–2026 Toyota Tundra",
@@ -3854,8 +3916,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-venza-2009-2012",
       "label": "2009–2012 Toyota Venza",
-      "group": "G6",
-      "groupNumber": 6,
       "template": "suv",
       "templateName": "Modern SUV",
       "templateSuits": "SUV, crossover",
@@ -3924,6 +3984,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Crossovers & SUVs",
+      "officialCategoryZh": "跨界车与SUV",
+      "officialCategoryKey": "suv",
+      "officialCategoryOrder": 1,
       "sales": {
         "id": "toyota-venza-2009-2012",
         "label": "2009–2012 Toyota Venza",
@@ -3961,8 +4025,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-yaris-2012-2014",
       "label": "2012–2014 Toyota Yaris",
-      "group": "G6",
-      "groupNumber": 6,
       "template": "suv",
       "templateName": "Modern SUV",
       "templateSuits": "SUV, crossover",
@@ -4031,6 +4093,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-yaris-2012-2014",
         "label": "2012–2014 Toyota Yaris",
@@ -4063,8 +4129,6 @@ window.TOYOTA_MIRROR_DATA = {
     {
       "id": "toyota-yaris-2015-2019",
       "label": "2015–2019 Toyota Yaris",
-      "group": "G2",
-      "groupNumber": 2,
       "template": "sedan",
       "templateName": "Sedan wedge",
       "templateSuits": "Sedan, coupe",
@@ -4123,6 +4187,10 @@ window.TOYOTA_MIRROR_DATA = {
           "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
         }
       ],
+      "officialCategory": "Cars & Minivan",
+      "officialCategoryZh": "轿车与厢式车",
+      "officialCategoryKey": "car_minivan",
+      "officialCategoryOrder": 2,
       "sales": {
         "id": "toyota-yaris-2015-2019",
         "label": "2015–2019 Toyota Yaris",
@@ -4163,626 +4231,70 @@ window.TOYOTA_MIRROR_DATA = {
       }
     }
   ],
-  "groups": [
+  "officialCategories": [
     {
-      "group": "G1",
-      "groupNumber": 1,
+      "key": "suv",
+      "label": "Crossovers & SUVs",
+      "zh": "跨界车与SUV",
+      "order": 1,
+      "sourceUrl": "https://www.toyota.com/suvs/",
       "models": [
-        "2010–2013 Toyota 4Runner",
-        "2014–2023 Toyota 4Runner",
-        "2022–2025 Toyota Corolla Cross",
-        "2023–2026 Toyota Crown",
-        "2007–2014 Toyota FJ Cruiser",
-        "2008–2013 Toyota Highlander",
-        "2014–2019 Toyota Highlander",
-        "2023–2026 Toyota Prius",
-        "2009–2012 Toyota RAV4",
-        "2013–2018 Toyota RAV4",
-        "2011–2014 Toyota Sienna",
-        "2015–2020 Toyota Sienna"
+        "toyota-4runner-2010-2013",
+        "toyota-4runner-2014-2023",
+        "toyota-c-hr-2018-2022",
+        "toyota-corolla-cross-2022-2025",
+        "toyota-fj-cruiser-2007-2014",
+        "toyota-highlander-2008-2013",
+        "toyota-highlander-2014-2019",
+        "toyota-highlander-2020-2025",
+        "toyota-rav4-2009-2012",
+        "toyota-rav4-2013-2018",
+        "toyota-rav4-2019-2025",
+        "toyota-sequoia-2023-2026",
+        "toyota-venza-2009-2012"
       ],
-      "modelCount": 12,
-      "template": "compact",
-      "templateName": "Compact rounded",
-      "templateSuits": "Cars and crossovers",
-      "glassW": 182,
-      "glassH": 128,
-      "aspect": 1.422,
-      "outline": [
-        [
-          0.245,
-          0.038,
-          84.3
-        ],
-        [
-          1,
-          0,
-          25.7
-        ],
-        [
-          0.973,
-          1,
-          52.1
-        ],
-        [
-          0.074,
-          1,
-          41.8
-        ],
-        [
-          0,
-          0.422,
-          12
-        ]
-      ],
-      "mainPath": "M 22.74 28.95 L 26.46 25.09 L 30.32 21.56 L 34.33 18.34 L 38.49 15.44 L 42.8 12.86 L 47.25 10.6 L 51.86 8.65 L 56.61 7.03 L 61.5 5.72 L 66.55 4.73 L 71.75 4.06 L 77.09 3.71 L 156.32 0.91 L 160.41 0.94 L 164.14 1.34 L 167.49 2.12 L 170.48 3.26 L 173.09 4.77 L 175.33 6.65 L 177.21 8.9 L 178.71 11.51 L 179.84 14.5 L 180.6 17.86 L 180.99 21.59 L 181.01 25.68 L 179.08 75.94 L 178.4 84.25 L 177.03 91.85 L 174.95 98.72 L 172.19 104.86 L 168.72 110.28 L 164.56 114.98 L 159.7 118.96 L 154.15 122.22 L 147.9 124.75 L 140.96 126.55 L 133.32 127.64 L 124.99 128.0 L 50.32 128.0 L 44.38 127.75 L 38.87 126.99 L 33.78 125.73 L 29.11 123.97 L 24.86 121.71 L 21.03 118.94 L 17.62 115.66 L 14.63 111.89 L 12.06 107.61 L 9.91 102.82 L 8.18 97.54 L 6.87 91.75 L 2.15 65.82 L 1.86 63.87 L 1.72 61.97 L 1.71 60.1 L 1.85 58.28 L 2.13 56.49 L 2.55 54.75 L 3.12 53.04 L 3.82 51.38 L 4.67 49.75 L 5.66 48.17 L 6.79 46.63 L 8.06 45.13 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.867,
-      "combined": 0.897,
-      "angle": -4,
-      "flip": false,
-      "aspectDiff": 0.073,
-      "priority": 4,
-      "tier": "优先试装",
-      "tierKey": "primary",
-      "recommended": [
-        {
-          "style": "rhombus",
-          "name": "Rhombus",
-          "zh": "菱形",
-          "mm": [
-            50,
-            46
-          ],
-          "path": "M 199.1 136.9 L 205.5 115.0 L 212.7 95.0 L 220.8 77.0 L 229.6 60.8 L 239.3 46.6 L 249.8 34.2 L 261.2 23.8 L 273.4 15.2 L 286.4 8.6 L 300.3 3.8 L 315.0 1.0 L 330.5 0.0 L 930.4 0.0 L 945.4 1.0 L 958.7 3.8 L 970.0 8.6 L 979.6 15.2 L 987.3 23.8 L 993.2 34.2 L 997.3 46.6 L 999.6 60.8 L 1000.0 77.0 L 998.6 95.0 L 995.4 115.0 L 990.4 136.9 L 800.9 863.1 L 794.5 885.0 L 787.3 905.0 L 779.2 923.0 L 770.4 939.2 L 760.7 953.4 L 750.2 965.8 L 738.8 976.2 L 726.6 984.8 L 713.6 991.4 L 699.7 996.2 L 685.0 999.0 L 669.5 1000.0 L 69.6 1000.0 L 54.6 999.0 L 41.3 996.2 L 30.0 991.4 L 20.4 984.8 L 12.7 976.2 L 6.8 965.8 L 2.7 953.4 L 0.4 939.2 L 0.0 923.0 L 1.4 905.0 L 4.6 885.0 L 9.6 863.1 Z"
-        },
-        {
-          "style": "fan",
-          "name": "Fan",
-          "zh": "扇形",
-          "mm": [
-            56,
-            56
-          ],
-          "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
-        }
-      ]
+      "count": 13
     },
     {
-      "group": "G2",
-      "groupNumber": 2,
+      "key": "car_minivan",
+      "label": "Cars & Minivan",
+      "zh": "轿车与厢式车",
+      "order": 2,
+      "sourceUrl": "https://www.toyota.com/cars/",
       "models": [
-        "2013–2018 Toyota Avalon",
-        "2012–2017 Toyota Camry",
-        "2009–2013 Toyota Corolla",
-        "2014–2019 Toyota Corolla",
-        "2010–2015 Toyota Prius",
-        "2012–2019 Toyota Prius c",
-        "2015–2019 Toyota Yaris"
+        "toyota-avalon-2013-2018",
+        "toyota-camry-2007-2011",
+        "toyota-camry-2012-2017",
+        "toyota-camry-2018-2024",
+        "toyota-corolla-2009-2013",
+        "toyota-corolla-2014-2019",
+        "toyota-corolla-2020-2025",
+        "toyota-crown-2023-2026",
+        "toyota-prius-2010-2015",
+        "toyota-prius-2016-2020",
+        "toyota-prius-2023-2026",
+        "toyota-prius-c-2012-2019",
+        "toyota-prius-v-2012-2017",
+        "toyota-sienna-2011-2014",
+        "toyota-sienna-2015-2020",
+        "toyota-yaris-2012-2014",
+        "toyota-yaris-2015-2019"
       ],
-      "modelCount": 7,
-      "template": "sedan",
-      "templateName": "Sedan wedge",
-      "templateSuits": "Sedan, coupe",
-      "glassW": 174,
-      "glassH": 126,
-      "aspect": 1.381,
-      "outline": [
-        [
-          0,
-          0.201,
-          38.7
-        ],
-        [
-          0.491,
-          0,
-          120
-        ],
-        [
-          1,
-          0.016,
-          28.5
-        ],
-        [
-          0.968,
-          1,
-          34.5
-        ],
-        [
-          0.229,
-          0.972,
-          120
-        ],
-        [
-          0.021,
-          0.602,
-          82.4
-        ]
-      ],
-      "mainPath": "M 1.79 50.08 L 1.67 46.08 L 1.9 42.32 L 2.49 38.81 L 3.44 35.55 L 4.74 32.53 L 6.4 29.75 L 8.41 27.22 L 10.78 24.94 L 13.5 22.9 L 16.58 21.11 L 20.01 19.57 L 23.8 18.27 L 43.82 12.34 L 50.76 10.37 L 57.74 8.6 L 64.74 7.0 L 71.76 5.59 L 78.81 4.37 L 85.88 3.33 L 92.98 2.48 L 100.1 1.81 L 107.24 1.33 L 114.41 1.03 L 121.61 0.92 L 128.83 0.99 L 145.51 1.37 L 150.05 1.67 L 154.18 2.36 L 157.89 3.43 L 161.19 4.89 L 164.08 6.74 L 166.56 8.97 L 168.62 11.59 L 170.27 14.6 L 171.5 17.99 L 172.32 21.77 L 172.73 25.94 L 172.72 30.49 L 169.98 91.53 L 169.49 97.03 L 168.55 102.04 L 167.15 106.55 L 165.29 110.58 L 162.97 114.11 L 160.2 117.15 L 156.97 119.69 L 153.28 121.75 L 149.13 123.31 L 144.53 124.39 L 139.46 124.97 L 133.94 125.05 L 68.75 123.27 L 64.01 122.98 L 59.43 122.39 L 55.0 121.49 L 50.72 120.29 L 46.6 118.78 L 42.64 116.96 L 38.83 114.84 L 35.18 112.41 L 31.68 109.67 L 28.33 106.63 L 25.15 103.28 L 22.11 99.63 L 18.88 95.46 L 16.43 92.16 L 14.17 88.78 L 12.1 85.33 L 10.22 81.82 L 8.52 78.23 L 7.01 74.56 L 5.69 70.83 L 4.55 67.03 L 3.6 63.15 L 2.83 59.2 L 2.26 55.18 L 1.86 51.09 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.871,
-      "combined": 0.89,
-      "angle": 0,
-      "flip": false,
-      "aspectDiff": 0.114,
-      "priority": 5,
-      "tier": "优先试装",
-      "tierKey": "primary",
-      "recommended": [
-        {
-          "style": "round",
-          "name": "Round",
-          "zh": "圆形",
-          "mm": [
-            50,
-            50
-          ],
-          "path": "M 0.0 490.0 L 3.4 411.7 L 13.6 340.3 L 30.6 275.6 L 54.4 217.8 L 85.1 166.7 L 122.5 122.5 L 166.7 85.1 L 217.8 54.4 L 275.6 30.6 L 340.3 13.6 L 411.7 3.4 L 490.0 0.0 L 510.0 0.0 L 588.3 3.4 L 659.7 13.6 L 724.4 30.6 L 782.2 54.4 L 833.3 85.1 L 877.5 122.5 L 914.9 166.7 L 945.6 217.8 L 969.4 275.6 L 986.4 340.3 L 996.6 411.7 L 1000.0 490.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 490.0 1000.0 L 411.7 996.6 L 340.3 986.4 L 275.6 969.4 L 217.8 945.6 L 166.7 914.9 L 122.5 877.5 L 85.1 833.3 L 54.4 782.2 L 30.6 724.4 L 13.6 659.7 L 3.4 588.3 L 0.0 510.0 Z"
-        }
-      ]
+      "count": 17
     },
     {
-      "group": "G3",
-      "groupNumber": 3,
+      "key": "trucks",
+      "label": "Trucks",
+      "zh": "皮卡",
+      "order": 3,
+      "sourceUrl": "https://www.toyota.com/trucks/",
       "models": [
-        "2018–2022 Toyota C-HR",
-        "2007–2011 Toyota Camry"
+        "toyota-tacoma-2012-2015",
+        "toyota-tacoma-2016-2023",
+        "toyota-tundra-2007-2021",
+        "toyota-tundra-2022-2026"
       ],
-      "modelCount": 2,
-      "template": "classic",
-      "templateName": "Classic rectangle",
-      "templateSuits": "Full-size pickup",
-      "glassW": 251,
-      "glassH": 144,
-      "aspect": 1.743,
-      "outline": [
-        [
-          0.061,
-          0.058,
-          120
-        ],
-        [
-          0.947,
-          0,
-          37
-        ],
-        [
-          1,
-          0.845,
-          12
-        ],
-        [
-          0.737,
-          1,
-          120
-        ],
-        [
-          0.329,
-          0.965,
-          120
-        ],
-        [
-          0.004,
-          0.842,
-          12
-        ]
-      ],
-      "mainPath": "M 8.3 63.67 L 9.81 54.82 L 11.99 46.71 L 14.85 39.34 L 18.39 32.71 L 22.6 26.81 L 27.49 21.66 L 33.05 17.24 L 39.3 13.57 L 46.22 10.63 L 53.81 8.44 L 62.08 6.98 L 71.03 6.26 L 200.72 1.39 L 206.66 1.42 L 212.13 1.99 L 217.15 3.08 L 221.71 4.7 L 225.81 6.86 L 229.46 9.54 L 232.65 12.76 L 235.38 16.5 L 237.65 20.78 L 239.46 25.58 L 240.82 30.92 L 241.72 36.78 L 249.7 109.75 L 249.83 111.68 L 249.78 113.5 L 249.56 115.21 L 249.16 116.81 L 248.58 118.29 L 247.83 119.66 L 246.91 120.92 L 245.8 122.06 L 244.52 123.1 L 243.07 124.02 L 241.44 124.83 L 239.63 125.52 L 217.33 133.06 L 211.93 134.8 L 206.5 136.36 L 201.05 137.74 L 195.57 138.95 L 190.07 139.99 L 184.55 140.85 L 179.0 141.53 L 173.42 142.04 L 167.83 142.37 L 162.2 142.53 L 156.55 142.51 L 150.88 142.32 L 123.43 140.97 L 116.63 140.59 L 109.84 140.12 L 103.06 139.55 L 96.29 138.89 L 89.54 138.14 L 82.8 137.29 L 76.07 136.36 L 69.35 135.33 L 62.65 134.2 L 55.96 132.99 L 49.28 131.68 L 42.61 130.28 L 12.73 123.79 L 10.87 123.3 L 9.19 122.69 L 7.69 121.94 L 6.38 121.06 L 5.26 120.05 L 4.31 118.91 L 3.55 117.64 L 2.98 116.24 L 2.59 114.71 L 2.38 113.05 L 2.35 111.26 L 2.51 109.34 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.846,
-      "combined": 0.85,
-      "angle": -2,
-      "flip": false,
-      "aspectDiff": 0.248,
-      "priority": 7,
-      "tier": "低优先级",
-      "tierKey": "low",
-      "recommended": [
-        {
-          "style": "fan",
-          "name": "Fan",
-          "zh": "扇形",
-          "mm": [
-            60,
-            60
-          ],
-          "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
-        },
-        {
-          "style": "rectangle",
-          "name": "Rectangle",
-          "zh": "矩形",
-          "mm": [
-            76,
-            40
-          ],
-          "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
-        }
-      ]
-    },
-    {
-      "group": "G4",
-      "groupNumber": 4,
-      "models": [
-        "2018–2024 Toyota Camry",
-        "2020–2025 Toyota Corolla"
-      ],
-      "modelCount": 2,
-      "template": "compact",
-      "templateName": "Compact rounded",
-      "templateSuits": "Cars and crossovers",
-      "glassW": 179,
-      "glassH": 125,
-      "aspect": 1.432,
-      "outline": [
-        [
-          0,
-          0.938,
-          59.7
-        ],
-        [
-          0.05,
-          0.075,
-          88.3
-        ],
-        [
-          0.949,
-          0,
-          29.8
-        ],
-        [
-          1,
-          0.574,
-          38.4
-        ],
-        [
-          0.846,
-          1,
-          32.6
-        ]
-      ],
-      "mainPath": "M 52.97 119.96 L 44.54 119.16 L 36.91 117.66 L 30.07 115.47 L 24.03 112.58 L 18.79 109.0 L 14.34 104.71 L 10.69 99.73 L 7.83 94.06 L 5.78 87.69 L 4.52 80.62 L 4.05 72.85 L 4.39 64.39 L 4.56 62.23 L 5.63 53.77 L 7.38 46.0 L 9.79 38.92 L 12.88 32.53 L 16.65 26.83 L 21.09 21.82 L 26.21 17.5 L 32.0 13.88 L 38.46 10.94 L 45.6 8.7 L 53.41 7.15 L 61.9 6.29 L 140.12 1.73 L 144.9 1.66 L 149.32 2.02 L 153.37 2.82 L 157.07 4.05 L 160.4 5.72 L 163.37 7.82 L 165.99 10.36 L 168.24 13.33 L 170.13 16.74 L 171.66 20.58 L 172.82 24.85 L 173.63 29.56 L 175.29 42.6 L 175.79 47.44 L 176.05 52.23 L 176.07 56.99 L 175.85 61.7 L 175.39 66.36 L 174.7 70.99 L 173.76 75.57 L 172.58 80.11 L 171.17 84.61 L 169.52 89.06 L 167.62 93.47 L 165.49 97.84 L 164.94 98.91 L 162.58 103.06 L 160.0 106.84 L 157.2 110.23 L 154.18 113.24 L 150.94 115.86 L 147.48 118.1 L 143.79 119.96 L 139.89 121.43 L 135.77 122.52 L 131.43 123.23 L 126.87 123.56 L 122.09 123.5 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.865,
-      "combined": 0.898,
-      "angle": -4,
-      "flip": false,
-      "aspectDiff": 0.063,
-      "priority": 3,
-      "tier": "优先试装",
-      "tierKey": "primary",
-      "recommended": [
-        {
-          "style": "rhombus",
-          "name": "Rhombus",
-          "zh": "菱形",
-          "mm": [
-            50,
-            46
-          ],
-          "path": "M 199.1 136.9 L 205.5 115.0 L 212.7 95.0 L 220.8 77.0 L 229.6 60.8 L 239.3 46.6 L 249.8 34.2 L 261.2 23.8 L 273.4 15.2 L 286.4 8.6 L 300.3 3.8 L 315.0 1.0 L 330.5 0.0 L 930.4 0.0 L 945.4 1.0 L 958.7 3.8 L 970.0 8.6 L 979.6 15.2 L 987.3 23.8 L 993.2 34.2 L 997.3 46.6 L 999.6 60.8 L 1000.0 77.0 L 998.6 95.0 L 995.4 115.0 L 990.4 136.9 L 800.9 863.1 L 794.5 885.0 L 787.3 905.0 L 779.2 923.0 L 770.4 939.2 L 760.7 953.4 L 750.2 965.8 L 738.8 976.2 L 726.6 984.8 L 713.6 991.4 L 699.7 996.2 L 685.0 999.0 L 669.5 1000.0 L 69.6 1000.0 L 54.6 999.0 L 41.3 996.2 L 30.0 991.4 L 20.4 984.8 L 12.7 976.2 L 6.8 965.8 L 2.7 953.4 L 0.4 939.2 L 0.0 923.0 L 1.4 905.0 L 4.6 885.0 L 9.6 863.1 Z"
-        },
-        {
-          "style": "fan",
-          "name": "Fan",
-          "zh": "扇形",
-          "mm": [
-            56,
-            56
-          ],
-          "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
-        }
-      ]
-    },
-    {
-      "group": "G5",
-      "groupNumber": 5,
-      "models": [
-        "2020–2025 Toyota Highlander"
-      ],
-      "modelCount": 1,
-      "template": "suv",
-      "templateName": "Modern SUV",
-      "templateSuits": "SUV, crossover",
-      "glassW": 194,
-      "glassH": 137,
-      "aspect": 1.416,
-      "outline": [
-        [
-          0.045,
-          0.267,
-          60
-        ],
-        [
-          0.597,
-          0.017,
-          120
-        ],
-        [
-          1,
-          0.002,
-          18.4
-        ],
-        [
-          0.933,
-          1,
-          120
-        ],
-        [
-          0.139,
-          0.989,
-          48.5
-        ],
-        [
-          0.001,
-          0.753,
-          12
-        ]
-      ],
-      "mainPath": "M 4.55 69.2 L 5.43 63.92 L 6.7 58.96 L 8.34 54.3 L 10.35 49.97 L 12.75 45.94 L 15.52 42.23 L 18.66 38.83 L 22.19 35.75 L 26.09 32.98 L 30.37 30.53 L 35.03 28.39 L 40.06 26.56 L 79.32 14.0 L 85.41 12.13 L 91.53 10.41 L 97.68 8.83 L 103.85 7.41 L 110.05 6.13 L 116.27 5.0 L 122.52 4.01 L 128.79 3.18 L 135.09 2.49 L 141.41 1.95 L 147.75 1.56 L 154.13 1.32 L 175.61 0.76 L 178.53 0.81 L 181.18 1.12 L 183.54 1.69 L 185.63 2.52 L 187.44 3.62 L 188.97 4.97 L 190.21 6.59 L 191.18 8.47 L 191.87 10.61 L 192.28 13.01 L 192.41 15.67 L 192.26 18.59 L 187.37 70.0 L 185.89 80.7 L 183.56 90.46 L 180.38 99.27 L 176.36 107.15 L 171.49 114.09 L 165.77 120.09 L 159.21 125.14 L 151.8 129.26 L 143.55 132.44 L 134.45 134.68 L 124.5 135.98 L 113.71 136.34 L 47.53 135.69 L 44.16 135.55 L 40.88 135.19 L 37.72 134.62 L 34.65 133.82 L 31.69 132.81 L 28.83 131.58 L 26.07 130.14 L 23.42 128.47 L 20.87 126.59 L 18.43 124.5 L 16.09 122.18 L 13.85 119.65 L 7.85 112.4 L 6.64 110.84 L 5.55 109.25 L 4.59 107.62 L 3.77 105.95 L 3.06 104.24 L 2.49 102.5 L 2.04 100.72 L 1.72 98.9 L 1.53 97.04 L 1.47 95.15 L 1.53 93.22 L 1.72 91.26 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.89,
-      "combined": 0.91,
-      "angle": -14,
-      "flip": false,
-      "aspectDiff": 0.079,
-      "priority": 2,
-      "tier": "形态接近·需实物复核",
-      "tierKey": "secondary",
-      "recommended": [
-        {
-          "style": "rhombus",
-          "name": "Rhombus",
-          "zh": "菱形",
-          "mm": [
-            58,
-            36
-          ],
-          "path": "M 199.1 136.9 L 205.5 115.0 L 212.7 95.0 L 220.8 77.0 L 229.6 60.8 L 239.3 46.6 L 249.8 34.2 L 261.2 23.8 L 273.4 15.2 L 286.4 8.6 L 300.3 3.8 L 315.0 1.0 L 330.5 0.0 L 930.4 0.0 L 945.4 1.0 L 958.7 3.8 L 970.0 8.6 L 979.6 15.2 L 987.3 23.8 L 993.2 34.2 L 997.3 46.6 L 999.6 60.8 L 1000.0 77.0 L 998.6 95.0 L 995.4 115.0 L 990.4 136.9 L 800.9 863.1 L 794.5 885.0 L 787.3 905.0 L 779.2 923.0 L 770.4 939.2 L 760.7 953.4 L 750.2 965.8 L 738.8 976.2 L 726.6 984.8 L 713.6 991.4 L 699.7 996.2 L 685.0 999.0 L 669.5 1000.0 L 69.6 1000.0 L 54.6 999.0 L 41.3 996.2 L 30.0 991.4 L 20.4 984.8 L 12.7 976.2 L 6.8 965.8 L 2.7 953.4 L 0.4 939.2 L 0.0 923.0 L 1.4 905.0 L 4.6 885.0 L 9.6 863.1 Z"
-        },
-        {
-          "style": "rectangle",
-          "name": "Rectangle",
-          "zh": "矩形",
-          "mm": [
-            64,
-            46
-          ],
-          "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
-        }
-      ]
-    },
-    {
-      "group": "G6",
-      "groupNumber": 6,
-      "models": [
-        "2016–2020 Toyota Prius",
-        "2012–2017 Toyota Prius v",
-        "2016–2023 Toyota Tacoma",
-        "2009–2012 Toyota Venza",
-        "2012–2014 Toyota Yaris"
-      ],
-      "modelCount": 5,
-      "template": "suv",
-      "templateName": "Modern SUV",
-      "templateSuits": "SUV, crossover",
-      "glassW": 181,
-      "glassH": 123,
-      "aspect": 1.472,
-      "outline": [
-        [
-          0.076,
-          0.246,
-          86.7
-        ],
-        [
-          0.699,
-          0.007,
-          120
-        ],
-        [
-          1,
-          0.005,
-          27.2
-        ],
-        [
-          0.974,
-          0.978,
-          40.1
-        ],
-        [
-          0.169,
-          1,
-          56.8
-        ],
-        [
-          0,
-          0.781,
-          27.1
-        ]
-      ],
-      "mainPath": "M 7.02 62.5 L 8.31 57.29 L 9.96 52.42 L 11.96 47.88 L 14.3 43.67 L 17.0 39.79 L 20.04 36.24 L 23.43 33.03 L 27.17 30.15 L 31.26 27.6 L 35.7 25.38 L 40.49 23.5 L 45.63 21.95 L 100.69 7.6 L 105.0 6.52 L 109.32 5.53 L 113.66 4.64 L 118.0 3.84 L 122.36 3.13 L 126.73 2.51 L 131.12 1.99 L 135.51 1.56 L 139.92 1.21 L 144.34 0.96 L 148.77 0.81 L 153.21 0.74 L 154.3 0.74 L 158.56 0.9 L 162.43 1.44 L 165.92 2.35 L 169.02 3.63 L 171.73 5.29 L 174.06 7.31 L 176.01 9.71 L 177.57 12.48 L 178.74 15.63 L 179.53 19.14 L 179.93 23.03 L 179.95 27.29 L 177.87 80.22 L 177.34 86.63 L 176.27 92.49 L 174.67 97.8 L 172.54 102.57 L 169.87 106.79 L 166.66 110.46 L 162.92 113.59 L 158.65 116.17 L 153.84 118.21 L 148.5 119.7 L 142.62 120.64 L 136.2 121.04 L 50.56 122.63 L 47.26 122.6 L 44.04 122.38 L 40.88 121.97 L 37.8 121.37 L 34.78 120.58 L 31.83 119.61 L 28.96 118.44 L 26.15 117.09 L 23.41 115.55 L 20.73 113.82 L 18.13 111.91 L 15.6 109.8 L 14.99 109.26 L 12.62 107.02 L 10.52 104.69 L 8.69 102.27 L 7.12 99.76 L 5.81 97.16 L 4.77 94.48 L 3.99 91.7 L 3.48 88.84 L 3.24 85.89 L 3.25 82.85 L 3.54 79.73 L 4.09 76.51 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.872,
-      "combined": 0.911,
-      "angle": -20,
-      "flip": false,
-      "aspectDiff": 0.023,
-      "priority": 1,
-      "tier": "形态接近·需实物复核",
-      "tierKey": "secondary",
-      "recommended": [
-        {
-          "style": "rhombus",
-          "name": "Rhombus",
-          "zh": "菱形",
-          "mm": [
-            58,
-            36
-          ],
-          "path": "M 199.1 136.9 L 205.5 115.0 L 212.7 95.0 L 220.8 77.0 L 229.6 60.8 L 239.3 46.6 L 249.8 34.2 L 261.2 23.8 L 273.4 15.2 L 286.4 8.6 L 300.3 3.8 L 315.0 1.0 L 330.5 0.0 L 930.4 0.0 L 945.4 1.0 L 958.7 3.8 L 970.0 8.6 L 979.6 15.2 L 987.3 23.8 L 993.2 34.2 L 997.3 46.6 L 999.6 60.8 L 1000.0 77.0 L 998.6 95.0 L 995.4 115.0 L 990.4 136.9 L 800.9 863.1 L 794.5 885.0 L 787.3 905.0 L 779.2 923.0 L 770.4 939.2 L 760.7 953.4 L 750.2 965.8 L 738.8 976.2 L 726.6 984.8 L 713.6 991.4 L 699.7 996.2 L 685.0 999.0 L 669.5 1000.0 L 69.6 1000.0 L 54.6 999.0 L 41.3 996.2 L 30.0 991.4 L 20.4 984.8 L 12.7 976.2 L 6.8 965.8 L 2.7 953.4 L 0.4 939.2 L 0.0 923.0 L 1.4 905.0 L 4.6 885.0 L 9.6 863.1 Z"
-        },
-        {
-          "style": "rectangle",
-          "name": "Rectangle",
-          "zh": "矩形",
-          "mm": [
-            64,
-            46
-          ],
-          "path": "M 0.0 215.7 L 1.0 181.2 L 4.0 149.8 L 9.0 121.3 L 16.1 95.9 L 25.1 73.4 L 36.2 53.9 L 49.3 37.4 L 64.3 24.0 L 81.4 13.5 L 100.5 6.0 L 121.6 1.5 L 144.7 0.0 L 855.3 0.0 L 878.4 1.5 L 899.5 6.0 L 918.6 13.5 L 935.7 24.0 L 950.7 37.4 L 963.8 53.9 L 974.9 73.4 L 983.9 95.9 L 991.0 121.3 L 996.0 149.8 L 999.0 181.2 L 1000.0 215.7 L 1000.0 784.3 L 999.0 818.8 L 996.0 850.2 L 991.0 878.7 L 983.9 904.1 L 974.9 926.6 L 963.8 946.1 L 950.7 962.6 L 935.7 976.0 L 918.6 986.5 L 899.5 994.0 L 878.4 998.5 L 855.3 1000.0 L 144.7 1000.0 L 121.6 998.5 L 100.5 994.0 L 81.4 986.5 L 64.3 976.0 L 49.3 962.6 L 36.2 946.1 L 25.1 926.6 L 16.1 904.1 L 9.0 878.7 L 4.0 850.2 L 1.0 818.8 L 0.0 784.3 Z"
-        }
-      ]
-    },
-    {
-      "group": "G7",
-      "groupNumber": 7,
-      "models": [
-        "2019–2025 Toyota RAV4"
-      ],
-      "modelCount": 1,
-      "template": "compact",
-      "templateName": "Compact rounded",
-      "templateSuits": "Cars and crossovers",
-      "glassW": 197,
-      "glassH": 152,
-      "aspect": 1.296,
-      "outline": [
-        [
-          0.065,
-          0.227,
-          57.6
-        ],
-        [
-          0.543,
-          0.008,
-          120
-        ],
-        [
-          0.972,
-          0,
-          51.5
-        ],
-        [
-          0.973,
-          1,
-          72.6
-        ],
-        [
-          0.202,
-          0.972,
-          120
-        ],
-        [
-          0,
-          0.721,
-          12
-        ]
-      ],
-      "mainPath": "M 6.53 71.3 L 7.78 65.33 L 9.43 59.71 L 11.48 54.42 L 13.93 49.47 L 16.78 44.86 L 20.03 40.59 L 23.69 36.66 L 27.75 33.06 L 32.21 29.81 L 37.07 26.89 L 42.33 24.31 L 48.0 22.06 L 67.92 15.02 L 74.45 12.81 L 81.0 10.79 L 87.59 8.94 L 94.22 7.28 L 100.87 5.81 L 107.56 4.52 L 114.28 3.41 L 121.04 2.48 L 127.82 1.74 L 134.64 1.19 L 141.5 0.81 L 148.38 0.62 L 150.07 0.6 L 156.69 0.79 L 162.73 1.56 L 168.19 2.92 L 173.08 4.87 L 177.4 7.39 L 181.14 10.5 L 184.31 14.2 L 186.91 18.47 L 188.93 23.33 L 190.37 28.78 L 191.24 34.8 L 191.54 41.42 L 191.59 79.4 L 191.1 90.98 L 189.6 101.53 L 187.09 111.04 L 183.58 119.51 L 179.05 126.94 L 173.51 133.34 L 166.97 138.7 L 159.42 143.03 L 150.85 146.32 L 141.28 148.57 L 130.7 149.79 L 119.11 149.97 L 66.8 148.5 L 62.35 148.25 L 58.0 147.75 L 53.76 147.0 L 49.63 146.0 L 45.6 144.76 L 41.67 143.26 L 37.85 141.51 L 34.13 139.52 L 30.51 137.28 L 27.0 134.78 L 23.6 132.04 L 20.29 129.05 L 8.66 117.9 L 7.29 116.49 L 6.07 115.03 L 5.0 113.52 L 4.07 111.97 L 3.3 110.36 L 2.67 108.71 L 2.19 107.01 L 1.86 105.26 L 1.68 103.46 L 1.64 101.61 L 1.76 99.71 L 2.02 97.76 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.892,
-      "combined": 0.883,
-      "angle": -8,
-      "flip": false,
-      "aspectDiff": 0.199,
-      "priority": 6,
-      "tier": "优先试装",
-      "tierKey": "primary",
-      "recommended": [
-        {
-          "style": "rhombus",
-          "name": "Rhombus",
-          "zh": "菱形",
-          "mm": [
-            50,
-            46
-          ],
-          "path": "M 199.1 136.9 L 205.5 115.0 L 212.7 95.0 L 220.8 77.0 L 229.6 60.8 L 239.3 46.6 L 249.8 34.2 L 261.2 23.8 L 273.4 15.2 L 286.4 8.6 L 300.3 3.8 L 315.0 1.0 L 330.5 0.0 L 930.4 0.0 L 945.4 1.0 L 958.7 3.8 L 970.0 8.6 L 979.6 15.2 L 987.3 23.8 L 993.2 34.2 L 997.3 46.6 L 999.6 60.8 L 1000.0 77.0 L 998.6 95.0 L 995.4 115.0 L 990.4 136.9 L 800.9 863.1 L 794.5 885.0 L 787.3 905.0 L 779.2 923.0 L 770.4 939.2 L 760.7 953.4 L 750.2 965.8 L 738.8 976.2 L 726.6 984.8 L 713.6 991.4 L 699.7 996.2 L 685.0 999.0 L 669.5 1000.0 L 69.6 1000.0 L 54.6 999.0 L 41.3 996.2 L 30.0 991.4 L 20.4 984.8 L 12.7 976.2 L 6.8 965.8 L 2.7 953.4 L 0.4 939.2 L 0.0 923.0 L 1.4 905.0 L 4.6 885.0 L 9.6 863.1 Z"
-        },
-        {
-          "style": "fan",
-          "name": "Fan",
-          "zh": "扇形",
-          "mm": [
-            56,
-            56
-          ],
-          "path": "M 0.0 0.0 L 1000.0 0.0 L 1000.0 510.0 L 996.6 588.3 L 986.4 659.7 L 969.4 724.4 L 945.6 782.2 L 914.9 833.3 L 877.5 877.5 L 833.3 914.9 L 782.2 945.6 L 724.4 969.4 L 659.7 986.4 L 588.3 996.6 L 510.0 1000.0 L 0.0 1000.0 Z"
-        }
-      ]
-    },
-    {
-      "group": "G8",
-      "groupNumber": 8,
-      "models": [
-        "2023–2026 Toyota Sequoia",
-        "2012–2015 Toyota Tacoma",
-        "2007–2021 Toyota Tundra",
-        "2022–2026 Toyota Tundra"
-      ],
-      "modelCount": 4,
-      "template": "square",
-      "templateName": "Boxy",
-      "templateSuits": "Pickup, SUV, Jeep",
-      "glassW": 179,
-      "glassH": 150,
-      "aspect": 1.193,
-      "outline": [
-        [
-          0.085,
-          0,
-          25.3
-        ],
-        [
-          0.984,
-          0.017,
-          43.9
-        ],
-        [
-          1,
-          1,
-          40.6
-        ],
-        [
-          0,
-          0.985,
-          22.2
-        ]
-      ],
-      "mainPath": "M 12.62 25.17 L 13.21 21.15 L 14.12 17.49 L 15.34 14.18 L 16.87 11.23 L 18.72 8.63 L 20.89 6.39 L 23.37 4.51 L 26.17 2.97 L 29.28 1.8 L 32.71 0.98 L 36.45 0.51 L 40.51 0.4 L 132.24 1.85 L 139.26 2.27 L 145.68 3.29 L 151.5 4.9 L 156.72 7.12 L 161.35 9.93 L 165.38 13.35 L 168.81 17.36 L 171.64 21.98 L 173.87 27.2 L 175.51 33.01 L 176.55 39.43 L 176.99 46.44 L 178.21 109.41 L 178.06 115.89 L 177.32 121.8 L 176.02 127.13 L 174.14 131.9 L 171.68 136.1 L 168.65 139.72 L 165.05 142.78 L 160.87 145.26 L 156.12 147.18 L 150.79 148.52 L 144.88 149.29 L 138.4 149.49 L 22.2 148.03 L 18.67 147.83 L 15.48 147.33 L 12.63 146.53 L 10.12 145.42 L 7.95 144.01 L 6.12 142.3 L 4.63 140.28 L 3.48 137.97 L 2.67 135.35 L 2.2 132.42 L 2.07 129.2 L 2.27 125.67 Z",
-      "supplierPath": "M -34.29 -0.22 L -33.75 -2.67 L -32.23 -4.78 L -30.1 -6.44 L -27.84 -7.96 L -25.52 -9.41 L -23.18 -10.83 L -20.78 -12.17 L -18.33 -13.45 L -15.88 -14.72 L -13.38 -15.91 L -10.84 -17.04 L -8.28 -18.11 L -5.66 -19.08 L -2.96 -19.85 L -0.17 -20.28 L 2.67 -20.32 L 5.5 -20.19 L 8.32 -19.89 L 11.13 -19.55 L 13.93 -19.14 L 16.72 -18.66 L 19.49 -18.1 L 22.24 -17.47 L 24.96 -16.77 L 27.65 -15.96 L 30.22 -14.89 L 32.4 -13.31 L 33.8 -11.14 L 34.29 -8.68 L 34.17 -6.18 L 33.47 -3.74 L 32.64 -1.34 L 31.64 1.02 L 30.58 3.35 L 29.39 5.63 L 28.16 7.9 L 26.85 10.13 L 25.42 12.3 L 23.82 14.37 L 21.92 16.24 L 19.76 17.86 L 17.25 19.03 L 14.55 19.8 L 11.75 20.18 L 8.91 20.24 L 6.07 20.3 L 3.23 20.32 L 0.39 20.28 L -2.44 20.22 L -5.28 20.14 L -8.11 19.97 L -10.94 19.72 L -13.7 19.17 L -16.37 18.31 L -18.89 17.16 L -21.22 15.73 L -23.36 14.08 L -25.36 12.29 L -27.27 10.43 L -29.11 8.52 L -30.86 6.54 L -32.48 4.48 L -33.8 2.25 Z",
-      "iou": 0.811,
-      "combined": 0.806,
-      "angle": -4,
-      "flip": false,
-      "aspectDiff": 0.301,
-      "priority": 8,
-      "tier": "低优先级",
-      "tierKey": "low",
-      "recommended": [
-        {
-          "style": "square",
-          "name": "Rectangle",
-          "zh": "方形",
-          "mm": [
-            58,
-            58
-          ],
-          "path": "M 0.0 131.1 L 0.9 110.2 L 3.6 91.1 L 8.2 73.8 L 14.6 58.3 L 22.8 44.6 L 32.8 32.8 L 44.6 22.8 L 58.3 14.6 L 73.8 8.2 L 91.1 3.6 L 110.2 0.9 L 131.1 0.0 L 868.9 0.0 L 889.8 0.9 L 908.9 3.6 L 926.2 8.2 L 941.7 14.6 L 955.4 22.8 L 967.2 32.8 L 977.2 44.6 L 985.4 58.3 L 991.8 73.8 L 996.4 91.1 L 999.1 110.2 L 1000.0 131.1 L 1000.0 868.9 L 999.1 889.8 L 996.4 908.9 L 991.8 926.2 L 985.4 941.7 L 977.2 955.4 L 967.2 967.2 L 955.4 977.2 L 941.7 985.4 L 926.2 991.8 L 908.9 996.4 L 889.8 999.1 L 868.9 1000.0 L 131.1 1000.0 L 110.2 999.1 L 91.1 996.4 L 73.8 991.8 L 58.3 985.4 L 44.6 977.2 L 32.8 967.2 L 22.8 955.4 L 14.6 941.7 L 8.2 926.2 L 3.6 908.9 L 0.9 889.8 L 0.0 868.9 Z"
-        },
-        {
-          "style": "sleek",
-          "name": "Rectangle",
-          "zh": "长条矩形",
-          "mm": [
-            80,
-            38
-          ],
-          "path": "M 0.0 311.1 L 0.9 261.4 L 3.7 216.1 L 8.4 175.0 L 15.0 138.3 L 23.4 105.9 L 33.7 77.8 L 45.9 54.0 L 59.9 34.6 L 75.8 19.4 L 93.6 8.6 L 113.3 2.2 L 134.8 0.0 L 865.2 0.0 L 886.7 2.2 L 906.4 8.6 L 924.2 19.4 L 940.1 34.6 L 954.1 54.0 L 966.3 77.8 L 976.6 105.9 L 985.0 138.3 L 991.6 175.0 L 996.3 216.1 L 999.1 261.4 L 1000.0 311.1 L 1000.0 740.7 L 999.2 782.1 L 996.9 820.0 L 993.0 854.2 L 987.5 884.8 L 980.5 911.8 L 971.9 935.2 L 961.8 955.0 L 950.1 971.2 L 936.8 983.8 L 922.0 992.8 L 905.6 998.2 L 887.6 1000.0 L 112.4 1000.0 L 94.4 998.2 L 78.0 992.8 L 63.2 983.8 L 49.9 971.2 L 38.2 955.0 L 28.1 935.2 L 19.5 911.8 L 12.5 884.8 L 7.0 854.2 L 3.1 820.0 L 0.8 782.1 L 0.0 740.7 Z"
-        }
-      ]
+      "count": 4
     }
   ],
   "sales": {

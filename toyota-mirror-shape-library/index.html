@@ -13,7 +13,7 @@
   <header class="hero">
     <nav class="nav shell">
       <a class="brand" href="#top"><span class="brand-mark">M</span><span><b>Mirror Shape Lab</b><small>Toyota distilled data</small></span></a>
-      <div class="nav-links"><a href="#library">车型形状库</a><a href="#groups">8组轮廓</a><a href="#supplier">供应商镜面</a><a href="#method">口径与下载</a></div>
+      <div class="nav-links"><a href="#library">车型形状库</a><a href="#groups">官方分类</a><a href="#supplier">供应商镜面</a><a href="#method">口径与下载</a></div>
     </nav>
     <div class="hero-inner shell" id="top">
       <div class="hero-copy">
@@ -54,15 +54,15 @@
         <div class="sort-box"><label for="sortSelect">排序</label><select id="sortSelect"><option value="sales" selected>按美国保有量代理从高到低</option><option value="label">按年份／车型顺序</option><option value="priority">按试装优先级</option><option value="combined">按综合接近度</option><option value="area">按镜面宽度</option></select></div>
         <label class="overlay-switch"><input id="overlayToggle" type="checkbox" checked><span class="switch-track"><i></i></span><span><b>叠加中国外观专利镜面</b><small>尺寸68.58×40.64mm · 可拖动旋转</small></span></label>
       </div>
-      <div class="group-filters" id="groupFilters" aria-label="按轮廓组筛选"></div>
+      <div class="group-filters" id="groupFilters" aria-label="按Toyota官方车型分类筛选"></div>
       <div class="result-line"><span id="resultCount"></span><small>粗匹配分只用于试装排序，不代表官方适配率</small></div>
       <div class="model-grid" id="modelGrid"></div>
-      <div class="empty-state" id="emptyState" hidden>没有找到对应车型，请清空搜索或切换轮廓组。</div>
+      <div class="empty-state" id="emptyState" hidden>没有找到对应车型，请清空搜索或切换Toyota官方车型分类。</div>
     </section>
 
     <section class="section alt" id="groups">
       <div class="shell">
-        <div class="section-head"><div><p class="eyebrow dark">02 / SHAPE GROUPS</p><h2>8组主镜轮廓，覆盖34款车型</h2></div><p>同一组内车型共享归一化主镜轮廓，但尺寸与推荐形状仍需按车型查看。</p></div>
+        <div class="section-head"><div><p class="eyebrow dark">02 / OFFICIAL CATEGORIES</p><h2>按 Toyota 官方车型分类查看</h2></div><p>沿用 Toyota 美国官网车型导航的官方类别：Crossovers &amp; SUVs、Cars &amp; Minivan、Trucks。</p></div>
         <div class="group-grid" id="groupGrid"></div>
       </div>
     </section>
@@ -92,7 +92,7 @@
           <article class="method-card"><span>04</span><h3>中国外观专利</h3><p>当前无专利号、权利要求图、法律状态和实物三视图；照片轮廓不能替代专利范围比对或FTO。</p><b>结论：专利一致性待补证</b></article>
         </div>
         <div class="download-panel">
-          <div><span class="mini-label">OPEN DATA PACK</span><h3>下载 Toyota 镜面形状库</h3><p>Excel含34条车型、8个轮廓组、50个模板与结论口径；CSV／JSON可用于产品与研发二次分析。</p></div>
+          <div><span class="mini-label">OPEN DATA PACK</span><h3>下载 Toyota 镜面形状库</h3><p>Excel含34条车型、Toyota官方车型分类、50个模板与结论口径；CSV／JSON可用于产品与研发二次分析。</p></div>
           <div class="download-actions"><a href="downloads/TOYOTA车型镜面形状库与供应商镜面匹配分析.xlsx" download>Excel 形状库 <span>↓</span></a><a href="downloads/toyota_mirror_shape_library.csv" download>CSV 数据 <span>↓</span></a><a href="downloads/toyota_model_us_sales_proxy.csv" download>区间销量代理 CSV <span>↓</span></a><a href="downloads/toyota_us_annual_sales_2005_2026.csv" download>年度销量明细 CSV <span>↓</span></a><a href="downloads/toyota_mirror_shape_library.json" download>JSON <span>↓</span></a><a href="assets/toyota-overlays.png" target="_blank" rel="noreferrer">轮廓叠加图 ↗</a></div>
         </div>
         <div class="source-line">镜面数据来源：<a href="https://blindspotfitter.com/fitter/" target="_blank" rel="noreferrer">BlindSpotFitter</a> 公开页面内嵌数据 · 2026-12-24。销量数据来源：<a href="https://www.goodcarbadcar.net/?s=Toyota" target="_blank" rel="noreferrer">GoodCarBadCar Toyota 报告</a> · 抓取于2026-12-28 · 仅作内部选品、试装与市场筛查。</div>
