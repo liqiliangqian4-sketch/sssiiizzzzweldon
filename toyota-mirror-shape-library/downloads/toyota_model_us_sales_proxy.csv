@@ -1,0 +1,35 @@
+﻿model_id,车型,区间起始年,区间结束年,区间累计美国销量_保有量代理,包含2026年1至11月部分数据,口径备注,GoodCarBadCar来源
+toyota-4runner-2010-2013,2010–2013 Toyota 4Runner,2010,2013,188335,否,,https://www.goodcarbadcar.net/toyota-4runner-sales-figures/
+toyota-4runner-2014-2023,2014–2023 Toyota 4Runner,2014,2023,1199855,否,,https://www.goodcarbadcar.net/toyota-4runner-sales-figures/
+toyota-avalon-2013-2018,2013–2018 Toyota Avalon,2013,2018,312478,否,,https://www.goodcarbadcar.net/toyota-avalon-sales-figures/
+toyota-c-hr-2018-2022,2018–2022 Toyota C-HR,2018,2022,189356,否,,https://www.goodcarbadcar.net/toyota-chr-sales-figures-usa-canada/
+toyota-camry-2007-2011,2007–2011 Toyota Camry,2007,2011,1900312,否,,https://www.goodcarbadcar.net/toyota-camry-sales-figures/
+toyota-camry-2012-2017,2012–2017 Toyota Camry,2012,2017,2447027,否,,https://www.goodcarbadcar.net/toyota-camry-sales-figures/
+toyota-camry-2018-2024,2018–2024 Toyota Camry,2018,2024,2184285,否,,https://www.goodcarbadcar.net/toyota-camry-sales-figures/
+toyota-corolla-2009-2013,2009–2013 Toyota Corolla,2009,2013,1396342,否,,https://www.goodcarbadcar.net/toyota-corolla-sales-figures/
+toyota-corolla-2014-2019,2014–2019 Toyota Corolla,2014,2019,2006737,否,,https://www.goodcarbadcar.net/toyota-corolla-sales-figures/
+toyota-corolla-2020-2025,2020–2025 Toyota Corolla,2020,2025,1421753,否,,https://www.goodcarbadcar.net/toyota-corolla-sales-figures/
+toyota-corolla-cross-2022-2025,2022–2025 Toyota Corolla Cross,2022,2025,320595,否,,https://www.goodcarbadcar.net/toyota-corolla-cross-sales-figures/
+toyota-crown-2023-2026,2023–2026 Toyota Crown,2023,2026,59039,是,,https://www.goodcarbadcar.net/toyota-crown-sales-figures/
+toyota-fj-cruiser-2007-2014,2007–2014 Toyota FJ Cruiser,2007,2014,162791,否,,https://www.goodcarbadcar.net/toyota-fj-cruiser-sales-figures/
+toyota-highlander-2008-2013,2008–2013 Toyota Highlander,2008,2013,629778,否,,https://www.goodcarbadcar.net/toyota-highlander-sales-figures/
+toyota-highlander-2014-2019,2014–2019 Toyota Highlander,2014,2019,1196144,否,,https://www.goodcarbadcar.net/toyota-highlander-sales-figures/
+toyota-highlander-2020-2025,2020–2025 Toyota Highlander,2020,2025,1014618,否,,https://www.goodcarbadcar.net/toyota-highlander-sales-figures/
+toyota-prius-2010-2015,2010–2015 Toyota Prius,2010,2015,1140441,否,Prius家族合计，GCBC未单列该子车型,https://www.goodcarbadcar.net/toyota-prius-sales-figures/
+toyota-prius-2016-2020,2016–2020 Toyota Prius,2016,2020,446123,否,Prius家族合计，GCBC未单列该子车型,https://www.goodcarbadcar.net/toyota-prius-sales-figures/
+toyota-prius-2023-2026,2023–2026 Toyota Prius,2023,2026,174526,是,Prius单车系（家族其他成员已停售）,https://www.goodcarbadcar.net/toyota-prius-sales-figures/
+toyota-prius-c-2012-2019,2012–2019 Toyota Prius c,2012,2019,1265647,否,Prius家族合计，GCBC未单列该子车型,https://www.goodcarbadcar.net/total-toyota-prius-sales-figures/
+toyota-prius-v-2012-2017,2012–2017 Toyota Prius v,2012,2017,1108339,否,Prius家族合计，GCBC未单列该子车型,https://www.goodcarbadcar.net/total-toyota-prius-sales-figures/
+toyota-rav4-2009-2012,2009–2012 Toyota RAV4,2009,2012,624097,否,,https://www.goodcarbadcar.net/toyota-rav4-sales-figures/
+toyota-rav4-2013-2018,2013–2018 Toyota RAV4,2013,2018,1988260,否,,https://www.goodcarbadcar.net/toyota-rav4-sales-figures/
+toyota-rav4-2019-2025,2019–2025 Toyota RAV4,2019,2025,3075559,否,,https://www.goodcarbadcar.net/toyota-rav4-sales-figures/
+toyota-sequoia-2023-2026,2023–2026 Toyota Sequoia,2023,2026,100134,是,,https://www.goodcarbadcar.net/toyota-sequoia-sales-figures/
+toyota-sienna-2011-2014,2011–2014 Toyota Sienna,2011,2014,471770,否,,https://www.goodcarbadcar.net/toyota-sienna-sales-figures/
+toyota-sienna-2015-2020,2015–2020 Toyota Sienna,2015,2020,580919,否,,https://www.goodcarbadcar.net/toyota-sienna-sales-figures/
+toyota-tacoma-2012-2015,2012–2015 Toyota Tacoma,2012,2015,635453,否,,https://www.goodcarbadcar.net/toyota-tacoma-sales-figures/
+toyota-tacoma-2016-2023,2016–2023 Toyota Tacoma,2016,2023,1847631,否,,https://www.goodcarbadcar.net/toyota-tacoma-sales-figures/
+toyota-tundra-2007-2021,2007–2021 Toyota Tundra,2007,2021,1689999,否,,https://www.goodcarbadcar.net/toyota-tundra-sales-figures/
+toyota-tundra-2022-2026,2022–2026 Toyota Tundra,2022,2026,669910,是,,https://www.goodcarbadcar.net/toyota-tundra-sales-figures/
+toyota-venza-2009-2012,2009–2012 Toyota Venza,2009,2012,183729,否,,https://www.goodcarbadcar.net/toyota-venza-sales-figures/
+toyota-yaris-2012-2014,2012–2014 Toyota Yaris,2012,2014,64905,否,,https://www.goodcarbadcar.net/toyota-yaris-total-sales-figures-usa-canada/
+toyota-yaris-2015-2019,2015–2019 Toyota Yaris,2015,2019,127189,否,,https://www.goodcarbadcar.net/toyota-yaris-total-sales-figures-usa-canada/

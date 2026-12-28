@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="BlindSpotFitter Toyota 原车镜面形状蒸馏：34款车型、8组主镜轮廓、推荐形状及供应商镜面粗匹配。">
+  <title>Toyota 原车镜面形状库｜Mirror Shape Lab</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c3441'/%3E%3Cpath d='M15 38C15 22 25 15 38 15c8 0 13 5 11 15-2 12-10 19-23 19-7 0-11-4-11-11Z' fill='%237fd9df'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="show-overlay">
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="hero">
+    <nav class="nav shell">
+      <a class="brand" href="#top"><span class="brand-mark">M</span><span><b>Mirror Shape Lab</b><small>Toyota distilled data</small></span></a>
+      <div class="nav-links"><a href="#library">车型形状库</a><a href="#groups">8组轮廓</a><a href="#supplier">供应商镜面</a><a href="#method">口径与下载</a></div>
+    </nav>
+    <div class="hero-inner shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i>BLINDSPOTFITTER 公开数据蒸馏 · 2026-12-24</p>
+        <h1>Toyota 原车镜面<br><em>形状库</em></h1>
+        <p class="lead">按车型拆解 Toyota 主镜轮廓、玻璃宽高与平台默认推荐形状。每一款车型都保留可检索的独立条目，并可叠加供应商镜面轮廓做粗形态核对。</p>
+        <div class="overall-sales-card" aria-label="总体Toyota美国累计销量代理">
+          <div><span class="mini-label">总体 TOYOTA · 美国累计销量／保有量代理</span><strong id="overallSales">49,723,974</strong><em>辆</em></div>
+          <p><b>2005–2025 完整年度 47,430,347 辆</b> ＋ 2026 年 1–11 月 2,293,627 辆。来源：GoodCarBadCar · Toyota Motor Corporation 美国口径（含 Lexus／Scion），累计新车销量，不等同于车管所在籍保有量。</p>
+        </div>
+        <div class="hero-stat-row" id="heroStats"></div>
+      </div>
+      <aside class="supplier-hero-card">
+        <div class="supplier-card-head"><span class="mini-label">供应商样品 / 厂商外观参考</span><span class="warn-dot">专利号待补</span></div>
+        <div class="supplier-photo"><img src="assets/supplier-mirror.jpg" alt="供应商镜面照片及提取轮廓"></div>
+        <div class="supplier-card-meta"><div><small>照片外接框宽高比</small><b id="supplierAspect">1.495</b></div><div><small>交互叠加尺寸</small><b>68.58 × 40.64 mm</b></div></div>
+        <p>叠加层形状仍为中国外观专利镜面原轮廓，仅将尺寸按参考图中的<strong>2.7×1.6 in 同类规格</strong>缩放。</p>
+      </aside>
+    </div>
+    <div class="hero-wave"></div>
+  </header>
+
+  <main>
+    <section class="notice-wrap shell">
+      <div class="notice-card">
+        <span class="notice-icon">!</span>
+        <div><strong>先看使用边界</strong><p>本页是公开适配器的几何蒸馏与形态筛查。Toyota 34 款均未得到平台“默认推荐”匹配；尺寸可放置不等于原厂同形，也不等于实车适配或中国外观专利侵权判断。</p></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="library">
+      <div class="section-head">
+        <div><p class="eyebrow dark">01 / MODEL LIBRARY</p><h2>34款 Toyota 主镜，逐一呈现</h2></div>
+        <p>拖动筛选或搜索车型；点击任意卡片查看完整轮廓、推荐后装镜形状与供应商叠加对比。</p>
+      </div>
+      <div class="control-panel">
+        <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="搜索车型，如 RAV4、Camry、Tundra…" aria-label="搜索Toyota车型"></div>
+        <div class="sort-box"><label for="sortSelect">排序</label><select id="sortSelect"><option value="sales" selected>按美国保有量代理从高到低</option><option value="label">按年份／车型顺序</option><option value="priority">按试装优先级</option><option value="combined">按综合接近度</option><option value="area">按镜面宽度</option></select></div>
+        <label class="overlay-switch"><input id="overlayToggle" type="checkbox" checked><span class="switch-track"><i></i></span><span><b>叠加中国外观专利镜面</b><small>尺寸68.58×40.64mm · 可拖动旋转</small></span></label>
+      </div>
+      <div class="group-filters" id="groupFilters" aria-label="按轮廓组筛选"></div>
+      <div class="result-line"><span id="resultCount"></span><small>粗匹配分只用于试装排序，不代表官方适配率</small></div>
+      <div class="model-grid" id="modelGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>没有找到对应车型，请清空搜索或切换轮廓组。</div>
+    </section>
+
+    <section class="section alt" id="groups">
+      <div class="shell">
+        <div class="section-head"><div><p class="eyebrow dark">02 / SHAPE GROUPS</p><h2>8组主镜轮廓，覆盖34款车型</h2></div><p>同一组内车型共享归一化主镜轮廓，但尺寸与推荐形状仍需按车型查看。</p></div>
+        <div class="group-grid" id="groupGrid"></div>
+      </div>
+    </section>
+
+    <section class="section shell" id="supplier">
+      <div class="section-head"><div><p class="eyebrow dark">03 / SUPPLIER SHAPE</p><h2>供应商镜面：更像什么？</h2></div><p>从 PPT 照片自动提取供应商轮廓后，重新与 BlindSpotFitter 的50个模板进行归一化交并比比较。</p></div>
+      <div class="supplier-analysis">
+        <article class="supplier-visual-panel">
+          <div class="supplier-lg"><img src="assets/supplier-mirror.jpg" alt="中国外观专利镜面的照片及提取轮廓"></div>
+          <div class="photo-notes"><span>形状来源 <b>中国外观专利镜面</b></span><span>交互尺寸 <b>68.58 × 40.64 mm</b></span><span>参考规格 <b>2.7 × 1.6 in</b></span><span>交互 <b>可拖动 · 可旋转</b></span></div>
+        </article>
+        <article class="candidate-panel">
+          <div class="panel-head"><div><span class="mini-label">TEMPLATE MATCH</span><h3>候选模板接近度</h3></div><small>0–1，越大越接近</small></div>
+          <div class="candidate-list" id="shapeCandidates"></div>
+          <div class="callout magenta"><strong>交互叠加已校正：</strong>洋红层仍使用原中国外观专利镜面的轮廓，宽68.58mm、高40.64mm是参照同类产品标示尺寸设定的模拟值；默认位于每款主镜外侧下方，可在卡片或详情中拖动与旋转。候选模板分数来自同一原PPT照片轮廓。</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="method">
+      <div class="shell">
+        <div class="section-head"><div><p class="eyebrow dark">04 / METHOD &amp; FILES</p><h2>判定口径与可下载数据</h2></div><p>把“形状像”“平台推荐”“尺寸可放”“官方适配”“专利同形”分开看；车型销量为 GoodCarBadCar 美国年度销量累计代理值。</p></div>
+        <div class="method-grid">
+          <article class="method-card"><span>01</span><h3>轮廓同形</h3><p>供应商归一化轮廓与8组Toyota主镜粗交并比为0.811–0.892，综合宽高比后为0.806–0.911。</p><b>结论：无唯一同形证据</b></article>
+          <article class="method-card"><span>02</span><h3>平台默认推荐</h3><p>Toyota 5个主镜模板族推荐菱形、扇形、圆形、矩形、方形或长条。供应商椭圆／泪滴／楔形均未进入默认推荐。</p><b>结论：34款默认推荐匹配=0</b></article>
+          <article class="method-card"><span>03</span><h3>后装尺寸空间</h3><p>以市场同类76×47mm估算，占Toyota主镜面积约9.4%–16.7%，尺寸上所有34款都可能放置。</p><b>结论：需实测曲率、胶贴与视野</b></article>
+          <article class="method-card"><span>04</span><h3>中国外观专利</h3><p>当前无专利号、权利要求图、法律状态和实物三视图；照片轮廓不能替代专利范围比对或FTO。</p><b>结论：专利一致性待补证</b></article>
+        </div>
+        <div class="download-panel">
+          <div><span class="mini-label">OPEN DATA PACK</span><h3>下载 Toyota 镜面形状库</h3><p>Excel含34条车型、8个轮廓组、50个模板与结论口径；CSV／JSON可用于产品与研发二次分析。</p></div>
+          <div class="download-actions"><a href="downloads/TOYOTA车型镜面形状库与供应商镜面匹配分析.xlsx" download>Excel 形状库 <span>↓</span></a><a href="downloads/toyota_mirror_shape_library.csv" download>CSV 数据 <span>↓</span></a><a href="downloads/toyota_model_us_sales_proxy.csv" download>区间销量代理 CSV <span>↓</span></a><a href="downloads/toyota_us_annual_sales_2005_2026.csv" download>年度销量明细 CSV <span>↓</span></a><a href="downloads/toyota_mirror_shape_library.json" download>JSON <span>↓</span></a><a href="assets/toyota-overlays.png" target="_blank" rel="noreferrer">轮廓叠加图 ↗</a></div>
+        </div>
+        <div class="source-line">镜面数据来源：<a href="https://blindspotfitter.com/fitter/" target="_blank" rel="noreferrer">BlindSpotFitter</a> 公开页面内嵌数据 · 2026-12-24。销量数据来源：<a href="https://www.goodcarbadcar.net/?s=Toyota" target="_blank" rel="noreferrer">GoodCarBadCar Toyota 报告</a> · 抓取于2026-12-28 · 仅作内部选品、试装与市场筛查。</div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="shell"><span>Mirror Shape Lab · Toyota distilled geometry</span><span>内部产品研究 · 非官方Toyota适配文件</span></div></footer>
+
+  <dialog class="model-dialog" id="modelDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="关闭">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
