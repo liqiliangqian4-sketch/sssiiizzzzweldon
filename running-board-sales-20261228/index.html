@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:,">
+  <title>脚踏品类销售地图与 4 款新品立项依据 | JOYTUTUS</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="bubble.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">JOYTUTUS · RUNNING BOARD · 2026.12</div>
+      <div class="hero-grid">
+        <div>
+          <h1>脚踏品类销售地图<br><span>与 4 款新品立项依据</span></h1>
+          <p class="lead">从 27 个内部 SKU 的 30 天销售、17 个已识别的 JOYTUTUS Amazon ASIN、10 个重点车型 2026年1–11月市场数据与 9 个 2027 待上市新品出发，回答三个问题：钱在哪些车型、哪些需求还在但供给要退出、为什么现在需要这 4 款新品。</p>
+        </div>
+        <aside class="hero-thesis">
+          <div class="label">先给结论</div>
+          <p id="heroThesis">内部脚踏盘子里，Wrangler JL 仍是第一现金牛，但 34.5% 的 30 天销售额来自清货 SKU。4 款新品分别是四条不同的立项路径：成熟需求扩价带、第三代代际补位、清货补位并修复利润、已验证需求降本重做。</p>
+        </aside>
+      </div>
+    </div>
+  </header>
+
+  <nav class="anchor-nav" aria-label="页面导航">
+    <div class="wrap">
+      <a href="#overview">总览</a>
+      <a href="#sales-map">销售地图</a>
+      <a href="#vehicle-map">车型机会</a>
+      <a href="#new-products">4 款新品</a>
+      <a href="#sku-detail">SKU 明细</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section" id="overview">
+      <div class="wrap">
+        <div class="kpi-grid" id="kpiGrid"></div>
+        <div class="insight-strip" id="insightStrip"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sales-map">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">01 · Sales map</div><h2>先把内部 27 个 SKU 的销售结构看清楚</h2><p>内部 SKU 30 天销售额按适配车型分组，橙色标出本轮 4 款新品相关车型组。</p></div>
+        </div>
+        <div class="grid-2 equal single">
+          <div class="panel">
+            <div class="panel-head"><div><h3 class="panel-title">内部 30 天销售额 · 按适配车型</h3><p class="panel-sub">来源：SKU 销售面板 · 27 个 SKU · 零销售车型保留显示</p></div></div>
+            <div id="internalSalesChart"></div>
+          </div>
+        </div>
+        <div class="panel status-wrap">
+          <div class="panel-head"><div><h3 class="panel-title">SKU 状态漏斗：谁在贡献销售，谁在退出，谁还没开始</h3><p class="panel-sub">按规则：正常销售但零销售 = 待上市。本快照 8 个清货 SKU 均有销售，归为清货中。</p></div></div>
+          <div id="statusFunnel"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="vehicle-map">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">02 · Vehicle bubble map</div><h2>细分车型 × GMV 气泡图</h2><p>10 个重点车型按 2026 年 GMV 车型大盘占比从高到低排列。灰柱为价格带 GMV，青色折线为明确适配该车型的 ASIN 数，实线圆图为 JOYTUTUS 公开 ASIN，虚线圆图为 2027 待上市产品。</p></div>
+        </div>
+        <div class="bubble-legend"><span><i class="lg-bar"></i>价格带 GMV</span><span><i class="lg-line"></i>ASIN 数量</span><span><i class="lg-dot"></i>JOYTUTUS 公开 ASIN</span><span><i class="lg-cross">×</i>清货淘汰</span><span><i class="lg-upcoming"></i>2027 待上市</span><span><i class="lg-new">新</i>本轮 4 款新品</span></div>
+        <div class="bubble-grid" id="vehicleBubbleGrid"></div>
+        <p class="footnote bubble-note">同一 ASIN 可兼容多个车型并分别计入，因此 10 张图的 ASIN 数和 GMV 不可直接相加；实线圆图展示 15 个有价格和图片的 JOYTUTUS ASIN，2 个缺价格图片的清单 ASIN 在最下方文字链接中保留；紫色虚线圆图为 9 个 2027 待上市产品，绿色“新”图标为本轮 4 款新品，均按售价放置。</p>
+      </div>
+    </section>
+
+    <section class="section" id="new-products">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">03 · New product rationale</div><h2>为什么开发这 4 款：每款都对应一条可验证的证据链</h2><p>不是四个“看到市场大就做”的故事。每张卡都按“需求证据 → 当前缺口 → 开发逻辑 → 立项门槛”展开，点击 Amazon ASIN 可直接打开公开链接。</p></div>
+        </div>
+        <div class="new-products" id="newProductCards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="sku-detail">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-kicker">04 · SKU detail</div><h2>27 个 SKU 的销售、状态与 Amazon 匹配明细</h2><p>支持按状态、车型筛选和搜索 SKU / 产品名 / ASIN。状态为“待上市”的 SKU 均为零销售且原状态正常销售；清货中 SKU 仍产生销售。</p></div>
+        </div>
+        <div class="toolbar">
+          <div class="filter-group" id="skuStatusFilters"></div>
+          <div class="search-box"><select id="skuVehicleFilter" aria-label="按车型筛选"><option value="all">全部车型</option></select><input id="skuSearch" type="search" placeholder="搜索 SKU、产品名、ASIN" aria-label="搜索 SKU"></div>
+        </div>
+        <div class="table-count" id="skuCount"></div>
+        <div class="table-wrap"><table id="skuTable"><thead><tr><th>#</th><th>车型组</th><th>SKU / 产品名称</th><th>状态</th><th class="num">30天销量</th><th class="num">30天销售额</th><th class="num">30天均价</th><th>Amazon 匹配</th></tr></thead><tbody id="skuTableBody"></tbody></table></div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="footer"><div class="wrap"><span>JOYTUTUS · 脚踏品类销售地图与新品立项证据</span><span>数据快照 2026-12-28 · 仅作内部经营分析</span></div></footer>
+  <script src="data/report-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
