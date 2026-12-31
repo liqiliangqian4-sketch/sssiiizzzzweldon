@@ -1,8 +1,15 @@
 {
   "site": "Amazon 汽配每日新品洞察",
   "schedule": "每天 10:00 Asia/Shanghai",
-  "updatedDate": "2026-12-30",
+  "updatedDate": "2026-12-31",
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "非标带灯汽配工具：完整核验合格0/5",
+      "url": "2026-12-31/",
+      "summary": "按 daily-product-insight 执行。今日未完成同时满足 Amazon 汽配适配/通用门槛、非标外观、带灯和真实功能的商品详情核验，因此合格0/5。普通收纳、饰件、防护件、OE件、普通应急电源不进入推荐；不带电旧配额与带灯新方向冲突继续标为 CONFIG_CONFLICT_POWERED_LIGHT。",
+      "items": []
+    },
     {
       "date": "2026-12-30",
       "title": "非标带灯汽配工具：今日完整核验合格0/5",

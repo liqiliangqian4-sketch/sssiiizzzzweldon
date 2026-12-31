@@ -1,8 +1,40 @@
 window.SOURCING_REPORTS = {
   "site": "TikTok Shop 美国站户外照明每日新品",
   "schedule": "每天 10:00 Asia/Shanghai",
-  "updatedDate": "2026-12-30",
+  "updatedDate": "2026-12-31",
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "非标带灯工具：合格1/3，Qawtor多功能工作灯",
+      "url": "2026-12-31/",
+      "summary": "按 daily-product-insight 新规则逐条核验。合格1/3：Qawtor 168-LED磁吸多功能工作灯，带4000mAh、电量显示、USB输出、磁吸和隐藏挂钩。其余候选在安全校验/页面错误处停止，保持空缺，不用普通灯或搜索卡凑数。",
+      "items": [
+        {
+          "id": "qawtor-168led-work-light",
+          "name": "Qawtor 168-LED 磁吸多功能工作灯",
+          "category": "磁吸工作灯 × 移动电源",
+          "priceUSD": 18.19,
+          "priceLabel": "$18.19",
+          "sold": 18000,
+          "soldLabel": "18.0K",
+          "rating": 4.7,
+          "ratingLabel": "4.7",
+          "status": "合格 · 高销量与近期评价",
+          "reviewSignal": "真实详情页：4.7 / 2,142评 · 已售18.0K · $18.19",
+          "listingEvidence": "真实购买评价可见2026-11-02、11-03、11-28、12-02及页面显示的6月历史评价；近期购买和评价仍活跃，官方上架日未公开。",
+          "appearance": "方形LED泛光面板配背部磁吸、隐藏挂钩和数显电量条，黑色工业工作灯形态；与普通圆柱手电或装饰露营灯明显不同。",
+          "function": "168颗LED工作照明、3档亮度、4000mAh可充电、USB输出可作应急移动电源、LCD电量显示、磁吸背面、隐藏挂勾、防尘防候；评论提到某规格还能太阳能充电，需按SKU确认。",
+          "image": "assets/qawtor-168led-work-light.webp",
+          "tiktokUrl": "https://shop.tiktok.com/us/pdp/multi-function-168-led-work-light-qawtor-rechargeable-3-modes-magnetic-mount-emergency-charging/1732428358421549750",
+          "sourcing": "1688词：磁吸工作灯 168LED 移动电源 电量显示 挂钩。重点核对4000mAh、USB输出、是否某SKU真带太阳能板、磁铁强度和挂勾寿命；1688需登录核价。",
+          "sourcingUrl": "https://s.1688.com/selloffer/offer_search.htm?keywords=%E7%A3%81%E5%90%B8%E5%B7%A5%E4%BD%9C%E7%81%AF%20168LED%20%E7%A7%BB%E5%8A%A8%E7%94%B5%E6%BA%90%20%E7%94%B5%E9%87%8F%E6%98%BE%E7%A4%BA%20%E6%8C%82%E9%92%A9",
+          "profit": "假设佣金9%、支付/汇损1.2%、联盟10%、退货6%、履约$4：按$18.19计扣货值前约$9.42；保本落地成本上限约$9.42（¥67）。若采购+包装+头程≤¥42（$5.87），情景贡献约$3.55，贡献率约19.5%。正式报价未取得。",
+          "profitBasis": "价格/销量/评分/真实评论已核验；费率、履约、采购为假设",
+          "reviewAnalysis": "真实评论原文与中文：①“Really very good item very powerful light... lightweight... price is good... best for emergency”→东西很好、灯光强、轻便、价格合理，适合应急。②“Nice lil light... very bright, lights up a room... price you can’t beat... top tells you percentage of charge”→灯很亮，能照亮一间房，性价比高，顶部百分比电量显示实用。③“It’s pretty bright! different modes, even flashlight mode! Solar power charging as well!”→很亮，有不同模式甚至手电模式，并且提到太阳能充电；但该评价对应LYD-UO9-ZJ，必须核对该SKU是否确有太阳能板。④“I love the magnets and the warm light... use it for vlogging and photography”→喜欢磁吸和暖光，用于视频拍摄。风险：部分评价为激励型，需实测USB输出容量、磁吸掉落、隐藏挂钩、长期电池衰减和不同SKU配置。",
+          "creator": "详情页未取得可验证的单条红人视频链接。"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "title": "非标带灯工具：磁吸拾取灯与7合1工作灯",
